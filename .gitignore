@@ -1,0 +1,14 @@
+build/
+
+# solver output
+*.h5
+*.xdmf
+*.csv
+perf.data*
+
+*.gif
+!figures/*.gif
+
+__pycache__/
+.venv/
+.DS_Store
