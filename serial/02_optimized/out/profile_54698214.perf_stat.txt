@@ -1,0 +1,18 @@
+# started on Wed May 27 01:27:52 2026
+
+
+ Performance counter stats for 'build/lbm-perf nx=2000 ny=2000 steps=5000 every=0 probe_x=-1 probe=/dev/null':
+
+ 2,364,279,352,319      cycles:u                                                              
+ 3,100,358,583,847      instructions:u                   #    1.31  insn per cycle            
+     3,849,509,517      LLC-load-misses:u                                                     
+     5,463,010,176      LLC-store-misses:u                                                    
+   429,337,791,976      L1-dcache-loads:u                                                     
+    68,256,397,069      L1-dcache-load-misses:u          #   15.90% of all L1-dcache accesses 
+
+     679.000231722 seconds time elapsed
+
+     677.297816000 seconds user
+       0.084747000 seconds sys
+
+

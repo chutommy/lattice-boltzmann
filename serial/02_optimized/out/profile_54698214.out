@@ -1,0 +1,52 @@
+=== SCALING / HEADLINE MLUPS ===
+
+LBM 2D D2Q9 BGK
+  grid          : 2000 x 2000
+  Re            : 100
+  u_in          : 0.05
+  tau           : 0.65
+  cylinder      : (500, 1000), r = 50
+  steps         : 5000
+  output every  : 0 (0 = off)
+  output prefix : out/lbm
+  probe at      : (-1, 1000) [disabled]
+  probe csv     : /dev/null
+Wall time : 676.726 s
+MLUPS     : 29.5541
+
+=== PERF STAT (raw counters -> out/perf_stat.txt) ===
+
+LBM 2D D2Q9 BGK
+  grid          : 2000 x 2000
+  Re            : 100
+  u_in          : 0.05
+  tau           : 0.65
+  cylinder      : (500, 1000), r = 50
+  steps         : 5000
+  output every  : 0 (0 = off)
+  output prefix : out/lbm
+  probe at      : (-1, 1000) [disabled]
+  probe csv     : /dev/null
+Wall time : 678.857 s
+MLUPS     : 29.4613
+
+=== PERF RECORD (call graph -> out/perf_report.txt) ===
+
+LBM 2D D2Q9 BGK
+  grid          : 2000 x 2000
+  Re            : 100
+  u_in          : 0.05
+  tau           : 0.65
+  cylinder      : (500, 1000), r = 50
+  steps         : 5000
+  output every  : 0 (0 = off)
+  output prefix : out/lbm
+  probe at      : (-1, 1000) [disabled]
+  probe csv     : /dev/null
+Wall time : 693.731 s
+MLUPS     : 28.8296
+
+=== Done. Raw artifacts in out/ ===
+  out/perf_stat.txt   -- perf stat raw output
+  out/perf_report.txt -- perf report (call graph)
+  out/perf.data       -- perf record raw data (load with perf report)

@@ -1,0 +1,87 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 157659
+#
+# Samples: 2M of event 'cycles:Pu'
+# Event count (approx.): 2249019906720
+#
+# Children      Self  Command   Shared Object         Symbol                                
+# ........  ........  ........  ....................  ......................................
+#
+   100.00%     0.00%  lbm-perf  libc.so.6             [.] __libc_start_call_main
+            |
+            ---__libc_start_call_main
+               main
+               |          
+                --99.99%--_ZN3LBM4stepEv
+                          |          
+                          |--69.91%--_ZN3LBM23collide_and_bounce_backEv
+                          |          
+                           --29.87%--_ZN3LBM6streamEv
+
+   100.00%     0.00%  lbm-perf  lbm-perf              [.] main
+            |
+            ---main
+               |          
+                --99.99%--_ZN3LBM4stepEv
+                          |          
+                          |--69.91%--_ZN3LBM23collide_and_bounce_backEv
+                          |          
+                           --29.87%--_ZN3LBM6streamEv
+
+    99.99%     0.05%  lbm-perf  lbm-perf              [.] _ZN3LBM4stepEv
+            |          
+             --99.95%--_ZN3LBM4stepEv
+                       |          
+                       |--69.91%--_ZN3LBM23collide_and_bounce_backEv
+                       |          
+                        --29.87%--_ZN3LBM6streamEv
+
+    69.91%    69.90%  lbm-perf  lbm-perf              [.] _ZN3LBM23collide_and_bounce_backEv
+            |          
+             --69.90%--__libc_start_call_main
+                       main
+                       _ZN3LBM4stepEv
+                       _ZN3LBM23collide_and_bounce_backEv
+
+    29.88%    29.61%  lbm-perf  lbm-perf              [.] _ZN3LBM6streamEv
+            |          
+             --29.61%--__libc_start_call_main
+                       main
+                       _ZN3LBM4stepEv
+                       |          
+                        --29.60%--_ZN3LBM6streamEv
+
+     0.28%     0.27%  lbm-perf  lbm-perf              [.] _ZN3LBM17stream_perim_cellEimm
+     0.15%     0.15%  lbm-perf  lbm-perf              [.] _ZN3LBM11apply_inletEv
+     0.04%     0.00%  lbm-perf  [unknown]             [.] 0xffffffffae800e70
+     0.01%     0.01%  lbm-perf  [unknown]             [k] 0xffffffffae8011c2
+     0.00%     0.00%  lbm-perf  lbm-perf              [.] _ZN3LBM10initializeEv
+     0.00%     0.00%  lbm-perf  [unknown]             [.] 0xffffffffae800bf0
+     0.00%     0.00%  lbm-perf  libc.so.6             [.] __memset_evex_unaligned_erms
+     0.00%     0.00%  lbm-perf  lbm-perf              [.] _ZN3LBMC2Emmddddd
+     0.00%     0.00%  lbm-perf  ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.00%     0.00%  lbm-perf  ld-linux-x86-64.so.2  [.] _dl_start_user
+     0.00%     0.00%  lbm-perf  ld-linux-x86-64.so.2  [.] _dl_sysdep_start
+     0.00%     0.00%  lbm-perf  ld-linux-x86-64.so.2  [.] dl_main
+     0.00%     0.00%  lbm-perf  ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.00%     0.00%  lbm-perf  [unknown]             [.] 0000000000000000
+     0.00%     0.00%  lbm-perf  ld-linux-x86-64.so.2  [.] check_match
+     0.00%     0.00%  lbm-perf  ld-linux-x86-64.so.2  [.] open_path
+     0.00%     0.00%  lbm-perf  [unknown]             [.] 0x2e335f4343470036
+     0.00%     0.00%  lbm-perf  ld-linux-x86-64.so.2  [.] _dl_map_object
+     0.00%     0.00%  lbm-perf  libc.so.6             [.] sysmalloc
+     0.00%     0.00%  lbm-perf  [unknown]             [.] 0x0000000000257388
+     0.00%     0.00%  lbm-perf  ld-linux-x86-64.so.2  [.] strcmp
+     0.00%     0.00%  lbm-perf  [unknown]             [.] 0x00000000000be2e0
+     0.00%     0.00%  lbm-perf  ld-linux-x86-64.so.2  [.] __GI___tunables_init
+     0.00%     0.00%  lbm-perf  ld-linux-x86-64.so.2  [.] _start
+     0.00%     0.00%  lbm-perf  libc.so.6             [.] _int_malloc
+     0.00%     0.00%  lbm-perf  lbm-perf              [.] _Znwm@plt
+     0.00%     0.00%  lbm-perf  libstdc++.so.6.0.32   [.] _Znwm
+
+
+#
+# (Tip: For tracepoint events, try: perf report -s trace_fields)
+#
