@@ -1,0 +1,362 @@
+# strong scaling (1 node) -- ven 29 mai 2026 04:57:38 CEST
+nx=200 ny=100 steps=10000 p=1 wall_s=2.88199 MLUPS=69.3965
+nx=200 ny=100 steps=10000 p=2 wall_s=1.31123 MLUPS=152.528
+nx=200 ny=100 steps=10000 p=4 wall_s=0.622255 MLUPS=321.412
+nx=200 ny=100 steps=10000 p=8 wall_s=0.335346 MLUPS=596.399
+nx=200 ny=100 steps=10000 p=16 wall_s=0.18719 MLUPS=1068.43
+nx=200 ny=100 steps=10000 p=32 wall_s=0.127921 MLUPS=1563.47
+nx=200 ny=100 steps=10000 p=64 wall_s=0.0961253 MLUPS=2080.62
+nx=200 ny=100 steps=10000 p=72 wall_s=0.0903302 MLUPS=2214.1
+#
+nx=400 ny=200 steps=10000 p=1 wall_s=22.9434 MLUPS=34.8684
+nx=400 ny=200 steps=10000 p=2 wall_s=11.642 MLUPS=68.7165
+nx=400 ny=200 steps=10000 p=4 wall_s=5.73967 MLUPS=139.381
+nx=400 ny=200 steps=10000 p=8 wall_s=2.73076 MLUPS=292.959
+nx=400 ny=200 steps=10000 p=16 wall_s=1.33429 MLUPS=599.568
+nx=400 ny=200 steps=10000 p=32 wall_s=0.781939 MLUPS=1023.1
+nx=400 ny=200 steps=10000 p=64 wall_s=0.425117 MLUPS=1881.84
+nx=400 ny=200 steps=10000 p=72 wall_s=0.390399 MLUPS=2049.19
+#
+nx=800 ny=400 steps=5000 p=1 wall_s=52.3175 MLUPS=30.5825
+nx=800 ny=400 steps=5000 p=2 wall_s=26.4549 MLUPS=60.4802
+nx=800 ny=400 steps=5000 p=4 wall_s=13.7422 MLUPS=116.43
+nx=800 ny=400 steps=5000 p=8 wall_s=7.62859 MLUPS=209.737
+nx=800 ny=400 steps=5000 p=16 wall_s=3.67286 MLUPS=435.628
+nx=800 ny=400 steps=5000 p=32 wall_s=1.5676 MLUPS=1020.67
+nx=800 ny=400 steps=5000 p=64 wall_s=0.763061 MLUPS=2096.82
+nx=800 ny=400 steps=5000 p=72 wall_s=0.700637 MLUPS=2283.63
+#
+nx=1000 ny=500 steps=1000 p=1 wall_s=16.6079 MLUPS=30.1062
+nx=1000 ny=500 steps=1000 p=2 wall_s=8.40383 MLUPS=59.4967
+nx=1000 ny=500 steps=1000 p=4 wall_s=4.49505 MLUPS=111.233
+nx=1000 ny=500 steps=1000 p=8 wall_s=2.73076 MLUPS=183.099
+nx=1000 ny=500 steps=1000 p=16 wall_s=1.75787 MLUPS=284.436
+nx=1000 ny=500 steps=1000 p=32 wall_s=0.562694 MLUPS=888.583
+nx=1000 ny=500 steps=1000 p=64 wall_s=0.246297 MLUPS=2030.07
+nx=1000 ny=500 steps=1000 p=72 wall_s=0.21717 MLUPS=2302.35
+#
+nx=2000 ny=1000 steps=1000 p=1 wall_s=66.711 MLUPS=29.9801
+nx=2000 ny=1000 steps=1000 p=2 wall_s=35.0562 MLUPS=57.0512
+nx=2000 ny=1000 steps=1000 p=4 wall_s=18.5697 MLUPS=107.702
+nx=2000 ny=1000 steps=1000 p=8 wall_s=11.4995 MLUPS=173.921
+nx=2000 ny=1000 steps=1000 p=16 wall_s=8.3537 MLUPS=239.415
+nx=2000 ny=1000 steps=1000 p=32 wall_s=4.39281 MLUPS=455.289
+nx=2000 ny=1000 steps=1000 p=64 wall_s=1.97734 MLUPS=1011.46
+nx=2000 ny=1000 steps=1000 p=72 wall_s=1.72381 MLUPS=1160.22
+#
+nx=4000 ny=2000 steps=500 p=1 wall_s=133.676 MLUPS=29.9231
+nx=4000 ny=2000 steps=500 p=2 wall_s=68.5782 MLUPS=58.3276
+nx=4000 ny=2000 steps=500 p=4 wall_s=37.4128 MLUPS=106.915
+nx=4000 ny=2000 steps=500 p=8 wall_s=23.0414 MLUPS=173.601
+nx=4000 ny=2000 steps=500 p=16 wall_s=16.2602 MLUPS=245.999
+nx=4000 ny=2000 steps=500 p=32 wall_s=9.15991 MLUPS=436.685
+nx=4000 ny=2000 steps=500 p=64 wall_s=4.54425 MLUPS=880.234
+nx=4000 ny=2000 steps=500 p=72 wall_s=4.01121 MLUPS=997.206
+#
+nx=8000 ny=4000 steps=200 p=1 wall_s=214.871 MLUPS=29.7853
+nx=8000 ny=4000 steps=200 p=2 wall_s=109.673 MLUPS=58.3555
+nx=8000 ny=4000 steps=200 p=4 wall_s=59.3786 MLUPS=107.783
+nx=8000 ny=4000 steps=200 p=8 wall_s=36.3922 MLUPS=175.862
+nx=8000 ny=4000 steps=200 p=16 wall_s=25.5818 MLUPS=250.178
+nx=8000 ny=4000 steps=200 p=32 wall_s=14.3674 MLUPS=445.453
+nx=8000 ny=4000 steps=200 p=64 wall_s=7.05444 MLUPS=907.231
+nx=8000 ny=4000 steps=200 p=72 wall_s=6.40743 MLUPS=998.84
+#
+nx=16000 ny=8000 steps=20 p=1 wall_s=85.3583 MLUPS=29.9912
+nx=16000 ny=8000 steps=20 p=2 wall_s=44.8833 MLUPS=57.0369
+nx=16000 ny=8000 steps=100 p=4 wall_s=119.102 MLUPS=107.471
+nx=16000 ny=8000 steps=100 p=8 wall_s=72.5361 MLUPS=176.464
+nx=16000 ny=8000 steps=100 p=16 wall_s=50.7533 MLUPS=252.2
+nx=16000 ny=8000 steps=100 p=32 wall_s=28.2036 MLUPS=453.842
+nx=16000 ny=8000 steps=100 p=64 wall_s=14.0621 MLUPS=910.249
+nx=16000 ny=8000 steps=100 p=72 wall_s=12.6328 MLUPS=1013.24
+#
+nx=200 ny=100 steps=10000 p=1 wall_s=2.87811 MLUPS=69.49
+nx=200 ny=100 steps=10000 p=2 wall_s=1.30853 MLUPS=152.843
+nx=200 ny=100 steps=10000 p=4 wall_s=0.622182 MLUPS=321.449
+nx=200 ny=100 steps=10000 p=8 wall_s=0.335141 MLUPS=596.765
+nx=200 ny=100 steps=10000 p=16 wall_s=0.1871 MLUPS=1068.95
+nx=200 ny=100 steps=10000 p=32 wall_s=0.127785 MLUPS=1565.12
+nx=200 ny=100 steps=10000 p=64 wall_s=0.0975474 MLUPS=2050.29
+nx=200 ny=100 steps=10000 p=72 wall_s=0.127168 MLUPS=1572.72
+#
+nx=400 ny=200 steps=10000 p=1 wall_s=22.9061 MLUPS=34.9252
+nx=400 ny=200 steps=10000 p=2 wall_s=11.6479 MLUPS=68.6819
+nx=400 ny=200 steps=10000 p=4 wall_s=5.73366 MLUPS=139.527
+nx=400 ny=200 steps=10000 p=8 wall_s=2.73503 MLUPS=292.501
+nx=400 ny=200 steps=10000 p=16 wall_s=1.33413 MLUPS=599.642
+nx=400 ny=200 steps=10000 p=32 wall_s=0.781371 MLUPS=1023.84
+nx=400 ny=200 steps=10000 p=64 wall_s=0.42518 MLUPS=1881.56
+nx=400 ny=200 steps=10000 p=72 wall_s=0.389404 MLUPS=2054.42
+#
+nx=800 ny=400 steps=5000 p=1 wall_s=52.2725 MLUPS=30.6088
+nx=800 ny=400 steps=5000 p=2 wall_s=26.4607 MLUPS=60.467
+nx=800 ny=400 steps=5000 p=4 wall_s=13.7808 MLUPS=116.104
+nx=800 ny=400 steps=5000 p=8 wall_s=7.60624 MLUPS=210.354
+nx=800 ny=400 steps=5000 p=16 wall_s=3.70048 MLUPS=432.376
+nx=800 ny=400 steps=5000 p=32 wall_s=1.56635 MLUPS=1021.48
+nx=800 ny=400 steps=5000 p=64 wall_s=0.765522 MLUPS=2090.08
+nx=800 ny=400 steps=5000 p=72 wall_s=0.690515 MLUPS=2317.11
+#
+nx=1000 ny=500 steps=1000 p=1 wall_s=16.5875 MLUPS=30.1431
+nx=1000 ny=500 steps=1000 p=2 wall_s=8.42535 MLUPS=59.3447
+nx=1000 ny=500 steps=1000 p=4 wall_s=4.62019 MLUPS=108.221
+nx=1000 ny=500 steps=1000 p=8 wall_s=2.68151 MLUPS=186.462
+nx=1000 ny=500 steps=1000 p=16 wall_s=1.75694 MLUPS=284.586
+nx=1000 ny=500 steps=1000 p=32 wall_s=0.561083 MLUPS=891.134
+nx=1000 ny=500 steps=1000 p=64 wall_s=0.246913 MLUPS=2025
+nx=1000 ny=500 steps=1000 p=72 wall_s=0.217849 MLUPS=2295.17
+#
+nx=2000 ny=1000 steps=1000 p=1 wall_s=66.7455 MLUPS=29.9646
+nx=2000 ny=1000 steps=1000 p=2 wall_s=34.1427 MLUPS=58.5777
+nx=2000 ny=1000 steps=1000 p=4 wall_s=18.726 MLUPS=106.803
+nx=2000 ny=1000 steps=1000 p=8 wall_s=11.5482 MLUPS=173.187
+nx=2000 ny=1000 steps=1000 p=16 wall_s=8.19525 MLUPS=244.044
+nx=2000 ny=1000 steps=1000 p=32 wall_s=4.2699 MLUPS=468.395
+nx=2000 ny=1000 steps=1000 p=64 wall_s=1.95048 MLUPS=1025.39
+nx=2000 ny=1000 steps=1000 p=72 wall_s=1.72994 MLUPS=1156.11
+#
+nx=4000 ny=2000 steps=500 p=1 wall_s=133.619 MLUPS=29.9359
+nx=4000 ny=2000 steps=500 p=2 wall_s=68.6307 MLUPS=58.283
+nx=4000 ny=2000 steps=500 p=4 wall_s=36.8946 MLUPS=108.417
+nx=4000 ny=2000 steps=500 p=8 wall_s=22.932 MLUPS=174.429
+nx=4000 ny=2000 steps=500 p=16 wall_s=16.2482 MLUPS=246.181
+nx=4000 ny=2000 steps=500 p=32 wall_s=9.15622 MLUPS=436.862
+nx=4000 ny=2000 steps=500 p=64 wall_s=4.48027 MLUPS=892.804
+nx=4000 ny=2000 steps=500 p=72 wall_s=4.27316 MLUPS=936.075
+#
+nx=8000 ny=4000 steps=200 p=1 wall_s=214.821 MLUPS=29.7922
+nx=8000 ny=4000 steps=200 p=2 wall_s=109.634 MLUPS=58.376
+nx=8000 ny=4000 steps=200 p=4 wall_s=58.99 MLUPS=108.493
+nx=8000 ny=4000 steps=200 p=8 wall_s=36.1297 MLUPS=177.14
+nx=8000 ny=4000 steps=200 p=16 wall_s=25.4973 MLUPS=251.007
+nx=8000 ny=4000 steps=200 p=32 wall_s=14.4302 MLUPS=443.516
+nx=8000 ny=4000 steps=200 p=64 wall_s=7.06466 MLUPS=905.918
+nx=8000 ny=4000 steps=200 p=72 wall_s=6.41301 MLUPS=997.972
+#
+nx=16000 ny=8000 steps=20 p=1 wall_s=85.3583 MLUPS=29.9912
+nx=16000 ny=8000 steps=20 p=2 wall_s=44.8833 MLUPS=57.0369
+nx=16000 ny=8000 steps=100 p=4 wall_s=119.554 MLUPS=107.065
+nx=16000 ny=8000 steps=100 p=8 wall_s=72.636 MLUPS=176.221
+nx=16000 ny=8000 steps=100 p=16 wall_s=50.7965 MLUPS=251.986
+nx=16000 ny=8000 steps=100 p=32 wall_s=28.1531 MLUPS=454.657
+nx=16000 ny=8000 steps=100 p=64 wall_s=14.0554 MLUPS=910.681
+nx=16000 ny=8000 steps=100 p=72 wall_s=12.6139 MLUPS=1014.75
+#
+nx=200 ny=100 steps=10000 p=1 wall_s=2.88346 MLUPS=69.3612
+nx=200 ny=100 steps=10000 p=2 wall_s=1.30981 MLUPS=152.694
+nx=200 ny=100 steps=10000 p=4 wall_s=0.625234 MLUPS=319.88
+nx=200 ny=100 steps=10000 p=8 wall_s=0.336348 MLUPS=594.623
+nx=200 ny=100 steps=10000 p=16 wall_s=0.188066 MLUPS=1063.46
+nx=200 ny=100 steps=10000 p=32 wall_s=0.127851 MLUPS=1564.32
+nx=200 ny=100 steps=10000 p=64 wall_s=0.097239 MLUPS=2056.79
+nx=200 ny=100 steps=10000 p=72 wall_s=0.0904294 MLUPS=2211.67
+#
+nx=400 ny=200 steps=10000 p=1 wall_s=22.9076 MLUPS=34.9229
+nx=400 ny=200 steps=10000 p=2 wall_s=11.6906 MLUPS=68.431
+nx=400 ny=200 steps=10000 p=4 wall_s=5.73925 MLUPS=139.391
+nx=400 ny=200 steps=10000 p=8 wall_s=2.74845 MLUPS=291.073
+nx=400 ny=200 steps=10000 p=16 wall_s=1.33491 MLUPS=599.29
+nx=400 ny=200 steps=10000 p=32 wall_s=0.781158 MLUPS=1024.12
+nx=400 ny=200 steps=10000 p=64 wall_s=0.426416 MLUPS=1876.1
+nx=400 ny=200 steps=10000 p=72 wall_s=0.390545 MLUPS=2048.42
+#
+nx=800 ny=400 steps=5000 p=1 wall_s=52.3749 MLUPS=30.549
+nx=800 ny=400 steps=5000 p=2 wall_s=26.4604 MLUPS=60.4677
+nx=800 ny=400 steps=5000 p=4 wall_s=13.7524 MLUPS=116.343
+nx=800 ny=400 steps=5000 p=8 wall_s=7.55241 MLUPS=211.853
+nx=800 ny=400 steps=5000 p=16 wall_s=3.64515 MLUPS=438.94
+nx=800 ny=400 steps=5000 p=32 wall_s=1.56716 MLUPS=1020.95
+nx=800 ny=400 steps=5000 p=64 wall_s=0.763735 MLUPS=2094.97
+nx=800 ny=400 steps=5000 p=72 wall_s=0.68959 MLUPS=2320.22
+#
+nx=1000 ny=500 steps=1000 p=1 wall_s=16.5935 MLUPS=30.1323
+nx=1000 ny=500 steps=1000 p=2 wall_s=8.46324 MLUPS=59.079
+nx=1000 ny=500 steps=1000 p=4 wall_s=4.59005 MLUPS=108.931
+nx=1000 ny=500 steps=1000 p=8 wall_s=2.68708 MLUPS=186.076
+nx=1000 ny=500 steps=1000 p=16 wall_s=1.75558 MLUPS=284.806
+nx=1000 ny=500 steps=1000 p=32 wall_s=0.562944 MLUPS=888.188
+nx=1000 ny=500 steps=1000 p=64 wall_s=0.245724 MLUPS=2034.8
+nx=1000 ny=500 steps=1000 p=72 wall_s=0.217226 MLUPS=2301.75
+#
+nx=2000 ny=1000 steps=1000 p=1 wall_s=66.8181 MLUPS=29.932
+nx=2000 ny=1000 steps=1000 p=2 wall_s=34.1938 MLUPS=58.4901
+nx=2000 ny=1000 steps=1000 p=4 wall_s=18.6762 MLUPS=107.088
+nx=2000 ny=1000 steps=1000 p=8 wall_s=11.5079 MLUPS=173.793
+nx=2000 ny=1000 steps=1000 p=16 wall_s=8.29102 MLUPS=241.225
+nx=2000 ny=1000 steps=1000 p=32 wall_s=4.40393 MLUPS=454.14
+nx=2000 ny=1000 steps=1000 p=64 wall_s=1.95088 MLUPS=1025.18
+nx=2000 ny=1000 steps=1000 p=72 wall_s=1.72295 MLUPS=1160.8
+#
+nx=4000 ny=2000 steps=500 p=1 wall_s=133.494 MLUPS=29.964
+nx=4000 ny=2000 steps=500 p=2 wall_s=68.7024 MLUPS=58.2221
+nx=4000 ny=2000 steps=500 p=4 wall_s=36.6539 MLUPS=109.129
+nx=4000 ny=2000 steps=500 p=8 wall_s=22.9033 MLUPS=174.647
+nx=4000 ny=2000 steps=500 p=16 wall_s=16.3011 MLUPS=245.382
+nx=4000 ny=2000 steps=500 p=32 wall_s=9.19921 MLUPS=434.82
+nx=4000 ny=2000 steps=500 p=64 wall_s=4.51592 MLUPS=885.755
+nx=4000 ny=2000 steps=500 p=72 wall_s=4.09344 MLUPS=977.174
+#
+nx=8000 ny=4000 steps=200 p=1 wall_s=214.859 MLUPS=29.787
+nx=8000 ny=4000 steps=200 p=2 wall_s=109.713 MLUPS=58.3343
+nx=8000 ny=4000 steps=200 p=4 wall_s=58.6814 MLUPS=109.064
+nx=8000 ny=4000 steps=200 p=8 wall_s=36.4795 MLUPS=175.441
+nx=8000 ny=4000 steps=200 p=16 wall_s=25.5668 MLUPS=250.325
+nx=8000 ny=4000 steps=200 p=32 wall_s=14.4167 MLUPS=443.93
+nx=8000 ny=4000 steps=200 p=64 wall_s=7.07682 MLUPS=904.362
+nx=8000 ny=4000 steps=200 p=72 wall_s=6.38532 MLUPS=1002.3
+#
+nx=16000 ny=8000 steps=20 p=1 wall_s=85.3583 MLUPS=29.9912
+nx=16000 ny=8000 steps=20 p=2 wall_s=44.8833 MLUPS=57.0369
+nx=16000 ny=8000 steps=100 p=4 wall_s=119.644 MLUPS=106.984
+nx=16000 ny=8000 steps=100 p=8 wall_s=72.2868 MLUPS=177.072
+nx=16000 ny=8000 steps=100 p=16 wall_s=50.7635 MLUPS=252.15
+nx=16000 ny=8000 steps=100 p=32 wall_s=28.1562 MLUPS=454.607
+nx=16000 ny=8000 steps=100 p=64 wall_s=14.0766 MLUPS=909.307
+nx=16000 ny=8000 steps=100 p=72 wall_s=12.6502 MLUPS=1011.84
+#
+nx=200 ny=100 steps=10000 p=1 wall_s=2.88803 MLUPS=69.2515
+nx=200 ny=100 steps=10000 p=2 wall_s=1.31522 MLUPS=152.066
+nx=200 ny=100 steps=10000 p=4 wall_s=0.621621 MLUPS=321.739
+nx=200 ny=100 steps=10000 p=8 wall_s=0.335538 MLUPS=596.057
+nx=200 ny=100 steps=10000 p=16 wall_s=0.186846 MLUPS=1070.4
+nx=200 ny=100 steps=10000 p=32 wall_s=0.129129 MLUPS=1548.83
+nx=200 ny=100 steps=10000 p=64 wall_s=0.0987835 MLUPS=2024.63
+nx=200 ny=100 steps=10000 p=72 wall_s=0.0927439 MLUPS=2156.48
+#
+nx=400 ny=200 steps=10000 p=1 wall_s=22.9094 MLUPS=34.9202
+nx=400 ny=200 steps=10000 p=2 wall_s=11.6623 MLUPS=68.5973
+nx=400 ny=200 steps=10000 p=4 wall_s=5.74323 MLUPS=139.294
+nx=400 ny=200 steps=10000 p=8 wall_s=2.73737 MLUPS=292.251
+nx=400 ny=200 steps=10000 p=16 wall_s=1.33845 MLUPS=597.708
+nx=400 ny=200 steps=10000 p=32 wall_s=0.781868 MLUPS=1023.19
+nx=400 ny=200 steps=10000 p=64 wall_s=0.426242 MLUPS=1876.87
+nx=400 ny=200 steps=10000 p=72 wall_s=0.390255 MLUPS=2049.94
+#
+nx=800 ny=400 steps=5000 p=1 wall_s=52.2722 MLUPS=30.609
+nx=800 ny=400 steps=5000 p=2 wall_s=26.449 MLUPS=60.4937
+nx=800 ny=400 steps=5000 p=4 wall_s=13.8292 MLUPS=115.697
+nx=800 ny=400 steps=5000 p=8 wall_s=7.63786 MLUPS=209.483
+nx=800 ny=400 steps=5000 p=16 wall_s=3.66597 MLUPS=436.447
+nx=800 ny=400 steps=5000 p=32 wall_s=1.56678 MLUPS=1021.2
+nx=800 ny=400 steps=5000 p=64 wall_s=0.763016 MLUPS=2096.94
+nx=800 ny=400 steps=5000 p=72 wall_s=0.788912 MLUPS=2028.11
+#
+nx=1000 ny=500 steps=1000 p=1 wall_s=16.5523 MLUPS=30.2072
+nx=1000 ny=500 steps=1000 p=2 wall_s=8.43985 MLUPS=59.2427
+nx=1000 ny=500 steps=1000 p=4 wall_s=4.50949 MLUPS=110.877
+nx=1000 ny=500 steps=1000 p=8 wall_s=2.68588 MLUPS=186.159
+nx=1000 ny=500 steps=1000 p=16 wall_s=1.76445 MLUPS=283.374
+nx=1000 ny=500 steps=1000 p=32 wall_s=0.561672 MLUPS=890.199
+nx=1000 ny=500 steps=1000 p=64 wall_s=0.246438 MLUPS=2028.91
+nx=1000 ny=500 steps=1000 p=72 wall_s=0.218097 MLUPS=2292.56
+#
+nx=2000 ny=1000 steps=1000 p=1 wall_s=66.7066 MLUPS=29.982
+nx=2000 ny=1000 steps=1000 p=2 wall_s=34.1758 MLUPS=58.5209
+nx=2000 ny=1000 steps=1000 p=4 wall_s=18.4394 MLUPS=108.463
+nx=2000 ny=1000 steps=1000 p=8 wall_s=11.6057 MLUPS=172.329
+nx=2000 ny=1000 steps=1000 p=16 wall_s=8.3699 MLUPS=238.951
+nx=2000 ny=1000 steps=1000 p=32 wall_s=4.30495 MLUPS=464.581
+nx=2000 ny=1000 steps=1000 p=64 wall_s=1.98186 MLUPS=1009.15
+nx=2000 ny=1000 steps=1000 p=72 wall_s=1.73919 MLUPS=1149.96
+#
+nx=4000 ny=2000 steps=500 p=1 wall_s=133.369 MLUPS=29.9921
+nx=4000 ny=2000 steps=500 p=2 wall_s=68.6118 MLUPS=58.299
+nx=4000 ny=2000 steps=500 p=4 wall_s=37.2324 MLUPS=107.433
+nx=4000 ny=2000 steps=500 p=8 wall_s=22.927 MLUPS=174.467
+nx=4000 ny=2000 steps=500 p=16 wall_s=16.2275 MLUPS=246.496
+nx=4000 ny=2000 steps=500 p=32 wall_s=9.27717 MLUPS=431.166
+nx=4000 ny=2000 steps=500 p=64 wall_s=4.50405 MLUPS=888.09
+nx=4000 ny=2000 steps=500 p=72 wall_s=4.13839 MLUPS=966.558
+#
+nx=8000 ny=4000 steps=200 p=1 wall_s=214.937 MLUPS=29.7762
+nx=8000 ny=4000 steps=200 p=2 wall_s=109.702 MLUPS=58.3398
+nx=8000 ny=4000 steps=200 p=4 wall_s=59.3784 MLUPS=107.783
+nx=8000 ny=4000 steps=200 p=8 wall_s=36.3022 MLUPS=176.298
+nx=8000 ny=4000 steps=200 p=16 wall_s=25.5982 MLUPS=250.017
+nx=8000 ny=4000 steps=200 p=32 wall_s=14.2806 MLUPS=448.162
+nx=8000 ny=4000 steps=200 p=64 wall_s=7.10309 MLUPS=901.017
+nx=8000 ny=4000 steps=200 p=72 wall_s=6.45406 MLUPS=991.624
+#
+nx=16000 ny=8000 steps=20 p=1 wall_s=85.3583 MLUPS=29.9912
+nx=16000 ny=8000 steps=20 p=2 wall_s=44.8833 MLUPS=57.0369
+nx=16000 ny=8000 steps=100 p=4 wall_s=119.272 MLUPS=107.318
+nx=16000 ny=8000 steps=100 p=8 wall_s=72.4352 MLUPS=176.71
+nx=16000 ny=8000 steps=100 p=16 wall_s=50.7712 MLUPS=252.112
+nx=16000 ny=8000 steps=100 p=32 wall_s=28.1689 MLUPS=454.402
+nx=16000 ny=8000 steps=100 p=64 wall_s=14.0772 MLUPS=909.271
+nx=16000 ny=8000 steps=100 p=72 wall_s=12.7378 MLUPS=1004.88
+#
+nx=200 ny=100 steps=10000 p=1 wall_s=2.8822 MLUPS=69.3914
+nx=200 ny=100 steps=10000 p=2 wall_s=1.31629 MLUPS=151.942
+nx=200 ny=100 steps=10000 p=4 wall_s=0.622233 MLUPS=321.423
+nx=200 ny=100 steps=10000 p=8 wall_s=0.336307 MLUPS=594.694
+nx=200 ny=100 steps=10000 p=16 wall_s=0.187021 MLUPS=1069.4
+nx=200 ny=100 steps=10000 p=32 wall_s=0.127932 MLUPS=1563.33
+nx=200 ny=100 steps=10000 p=64 wall_s=0.0974778 MLUPS=2051.75
+nx=200 ny=100 steps=10000 p=72 wall_s=0.0908173 MLUPS=2202.22
+#
+nx=400 ny=200 steps=10000 p=1 wall_s=22.9094 MLUPS=34.9202
+nx=400 ny=200 steps=10000 p=2 wall_s=11.7471 MLUPS=68.1019
+nx=400 ny=200 steps=10000 p=4 wall_s=5.73246 MLUPS=139.556
+nx=400 ny=200 steps=10000 p=8 wall_s=2.7396 MLUPS=292.013
+nx=400 ny=200 steps=10000 p=16 wall_s=1.34422 MLUPS=595.142
+nx=400 ny=200 steps=10000 p=32 wall_s=0.781595 MLUPS=1023.55
+nx=400 ny=200 steps=10000 p=64 wall_s=0.425608 MLUPS=1879.66
+nx=400 ny=200 steps=10000 p=72 wall_s=0.393778 MLUPS=2031.6
+#
+nx=800 ny=400 steps=5000 p=1 wall_s=52.1715 MLUPS=30.6681
+nx=800 ny=400 steps=5000 p=2 wall_s=26.4139 MLUPS=60.5741
+nx=800 ny=400 steps=5000 p=4 wall_s=13.7058 MLUPS=116.739
+nx=800 ny=400 steps=5000 p=8 wall_s=7.58988 MLUPS=210.807
+nx=800 ny=400 steps=5000 p=16 wall_s=3.67554 MLUPS=435.31
+nx=800 ny=400 steps=5000 p=32 wall_s=1.56839 MLUPS=1020.15
+nx=800 ny=400 steps=5000 p=64 wall_s=0.766837 MLUPS=2086.49
+nx=800 ny=400 steps=5000 p=72 wall_s=0.688552 MLUPS=2323.72
+#
+nx=1000 ny=500 steps=1000 p=1 wall_s=16.6535 MLUPS=30.0237
+nx=1000 ny=500 steps=1000 p=2 wall_s=8.71027 MLUPS=57.4035
+nx=1000 ny=500 steps=1000 p=4 wall_s=4.53946 MLUPS=110.145
+nx=1000 ny=500 steps=1000 p=8 wall_s=2.67887 MLUPS=186.646
+nx=1000 ny=500 steps=1000 p=16 wall_s=1.75555 MLUPS=284.81
+nx=1000 ny=500 steps=1000 p=32 wall_s=0.560995 MLUPS=891.274
+nx=1000 ny=500 steps=1000 p=64 wall_s=0.245647 MLUPS=2035.44
+nx=1000 ny=500 steps=1000 p=72 wall_s=0.541319 MLUPS=923.67
+#
+nx=2000 ny=1000 steps=1000 p=1 wall_s=66.7898 MLUPS=29.9447
+nx=2000 ny=1000 steps=1000 p=2 wall_s=34.1308 MLUPS=58.5981
+nx=2000 ny=1000 steps=1000 p=4 wall_s=18.592 MLUPS=107.573
+nx=2000 ny=1000 steps=1000 p=8 wall_s=11.5843 MLUPS=172.647
+nx=2000 ny=1000 steps=1000 p=16 wall_s=8.28505 MLUPS=241.399
+nx=2000 ny=1000 steps=1000 p=32 wall_s=4.31042 MLUPS=463.992
+nx=2000 ny=1000 steps=1000 p=64 wall_s=1.96486 MLUPS=1017.89
+nx=2000 ny=1000 steps=1000 p=72 wall_s=1.72152 MLUPS=1161.77
+#
+nx=4000 ny=2000 steps=500 p=1 wall_s=133.462 MLUPS=29.9711
+nx=4000 ny=2000 steps=500 p=2 wall_s=68.6475 MLUPS=58.2687
+nx=4000 ny=2000 steps=500 p=4 wall_s=37.4219 MLUPS=106.889
+nx=4000 ny=2000 steps=500 p=8 wall_s=22.8981 MLUPS=174.687
+nx=4000 ny=2000 steps=500 p=16 wall_s=16.234 MLUPS=246.396
+nx=4000 ny=2000 steps=500 p=32 wall_s=9.11504 MLUPS=438.835
+nx=4000 ny=2000 steps=500 p=64 wall_s=4.50763 MLUPS=887.383
+nx=4000 ny=2000 steps=500 p=72 wall_s=3.98912 MLUPS=1002.73
+#
+nx=8000 ny=4000 steps=200 p=1 wall_s=214.82 MLUPS=29.7923
+nx=8000 ny=4000 steps=200 p=2 wall_s=109.809 MLUPS=58.2828
+nx=8000 ny=4000 steps=200 p=4 wall_s=58.9353 MLUPS=108.594
+nx=8000 ny=4000 steps=200 p=8 wall_s=36.2982 MLUPS=176.317
+nx=8000 ny=4000 steps=200 p=16 wall_s=25.5199 MLUPS=250.784
+nx=8000 ny=4000 steps=200 p=32 wall_s=14.349 MLUPS=446.023
+nx=8000 ny=4000 steps=200 p=64 wall_s=7.10594 MLUPS=900.655
+nx=8000 ny=4000 steps=200 p=72 wall_s=6.6518 MLUPS=962.146
+#
+nx=16000 ny=8000 steps=20 p=1 wall_s=85.3583 MLUPS=29.9912
+nx=16000 ny=8000 steps=20 p=2 wall_s=44.8833 MLUPS=57.0369
+nx=16000 ny=8000 steps=100 p=4 wall_s=119.438 MLUPS=107.169
+nx=16000 ny=8000 steps=100 p=8 wall_s=72.5553 MLUPS=176.417
+nx=16000 ny=8000 steps=100 p=16 wall_s=50.8163 MLUPS=251.888
+nx=16000 ny=8000 steps=100 p=32 wall_s=28.1556 MLUPS=454.616
+nx=16000 ny=8000 steps=100 p=64 wall_s=14.0795 MLUPS=909.126
+nx=16000 ny=8000 steps=100 p=72 wall_s=12.6109 MLUPS=1015
+#
+# done -- ven 29 mai 2026 07:34:32 CEST

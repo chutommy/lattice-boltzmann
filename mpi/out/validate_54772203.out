@@ -1,0 +1,18 @@
+LBM 2D D2Q9 BGK MPI 32 rank(s), decomposition 8 x 4
+  grid          : 800 x 400
+  Re            : 100
+  u_in          : 0.05
+  tau           : 0.53
+  cylinder      : (200, 200), r = 10
+  steps         : 60000
+  output every  : 0 (0 = off)
+  output prefix : out/lbm
+  probe at      : (280, 200)
+  probe csv     : out/probe.csv
+Wall time : 18.7599 s
+MLUPS     : 1023.46
+
+samples used : 30000  (skipped first 30000)
+peak freq    : 4.000000e-04  cycles per lattice step
+period       : 2500.00  steps
+St           : 0.1600    (literature ~ 0.16 at Re 100)
