@@ -1,0 +1,272 @@
+# weak scaling (1 node) -- ven 29 mai 2026 11:45:17 CEST
+local_nx=200 local_ny=100 steps=8000 p=1 dx=1 dy=1 global_nx=200 global_ny=100 wall_s=2.39996 MLUPS_total=66.6678 MLUPS_rank=66.667
+local_nx=200 local_ny=100 steps=8000 p=2 dx=2 dy=1 global_nx=400 global_ny=100 wall_s=2.4182 MLUPS_total=132.33 MLUPS_rank=66.165
+local_nx=200 local_ny=100 steps=8000 p=4 dx=2 dy=2 global_nx=400 global_ny=200 wall_s=4.59339 MLUPS_total=139.331 MLUPS_rank=34.832
+local_nx=200 local_ny=100 steps=8000 p=8 dx=4 dy=2 global_nx=800 global_ny=200 wall_s=4.6893 MLUPS_total=272.962 MLUPS_rank=34.120
+local_nx=200 local_ny=100 steps=8000 p=16 dx=4 dy=4 global_nx=800 global_ny=400 wall_s=5.91928 MLUPS_total=432.485 MLUPS_rank=27.030
+local_nx=200 local_ny=100 steps=8000 p=32 dx=8 dy=4 global_nx=1600 global_ny=400 wall_s=7.06813 MLUPS_total=724.378 MLUPS_rank=22.636
+local_nx=200 local_ny=100 steps=8000 p=64 dx=8 dy=8 global_nx=1600 global_ny=800 wall_s=7.15448 MLUPS_total=1431.27 MLUPS_rank=22.363
+local_nx=200 local_ny=100 steps=8000 p=72 dx=9 dy=8 global_nx=1800 global_ny=800 wall_s=7.2326 MLUPS_total=1592.79 MLUPS_rank=22.122
+#
+local_nx=400 local_ny=200 steps=4000 p=1 dx=1 dy=1 global_nx=400 global_ny=200 wall_s=9.16295 MLUPS_total=34.9233 MLUPS_rank=34.923
+local_nx=400 local_ny=200 steps=4000 p=2 dx=2 dy=1 global_nx=800 global_ny=200 wall_s=9.44685 MLUPS_total=67.7475 MLUPS_rank=33.873
+local_nx=400 local_ny=200 steps=4000 p=4 dx=2 dy=2 global_nx=800 global_ny=400 wall_s=11.0795 MLUPS_total=115.529 MLUPS_rank=28.882
+local_nx=400 local_ny=200 steps=4000 p=8 dx=4 dy=2 global_nx=1600 global_ny=400 wall_s=13.7481 MLUPS_total=186.208 MLUPS_rank=23.276
+local_nx=400 local_ny=200 steps=4000 p=16 dx=4 dy=4 global_nx=1600 global_ny=800 wall_s=21.0228 MLUPS_total=243.545 MLUPS_rank=15.221
+local_nx=400 local_ny=200 steps=4000 p=32 dx=8 dy=4 global_nx=3200 global_ny=800 wall_s=21.8316 MLUPS_total=469.044 MLUPS_rank=14.657
+local_nx=400 local_ny=200 steps=4000 p=64 dx=8 dy=8 global_nx=3200 global_ny=1600 wall_s=22.9401 MLUPS_total=892.76 MLUPS_rank=13.949
+local_nx=400 local_ny=200 steps=4000 p=72 dx=9 dy=8 global_nx=3600 global_ny=1600 wall_s=22.6904 MLUPS_total=1015.41 MLUPS_rank=14.102
+#
+local_nx=800 local_ny=400 steps=1000 p=1 dx=1 dy=1 global_nx=800 global_ny=400 wall_s=10.4995 MLUPS_total=30.4775 MLUPS_rank=30.477
+local_nx=800 local_ny=400 steps=1000 p=2 dx=2 dy=1 global_nx=1600 global_ny=400 wall_s=10.9604 MLUPS_total=58.3921 MLUPS_rank=29.196
+local_nx=800 local_ny=400 steps=1000 p=4 dx=2 dy=2 global_nx=1600 global_ny=800 wall_s=11.9914 MLUPS_total=106.743 MLUPS_rank=26.685
+local_nx=800 local_ny=400 steps=1000 p=8 dx=4 dy=2 global_nx=3200 global_ny=800 wall_s=14.6568 MLUPS_total=174.664 MLUPS_rank=21.833
+local_nx=800 local_ny=400 steps=1000 p=16 dx=4 dy=4 global_nx=3200 global_ny=1600 wall_s=20.9671 MLUPS_total=244.192 MLUPS_rank=15.262
+local_nx=800 local_ny=400 steps=1000 p=32 dx=8 dy=4 global_nx=6400 global_ny=1600 wall_s=22.9948 MLUPS_total=445.318 MLUPS_rank=13.916
+local_nx=800 local_ny=400 steps=1000 p=64 dx=8 dy=8 global_nx=6400 global_ny=3200 wall_s=23.1932 MLUPS_total=883.018 MLUPS_rank=13.797
+local_nx=800 local_ny=400 steps=1000 p=72 dx=9 dy=8 global_nx=7200 global_ny=3200 wall_s=22.9484 MLUPS_total=1003.99 MLUPS_rank=13.944
+#
+local_nx=1000 local_ny=500 steps=500 p=1 dx=1 dy=1 global_nx=1000 global_ny=500 wall_s=8.35825 MLUPS_total=29.9106 MLUPS_rank=29.910
+local_nx=1000 local_ny=500 steps=500 p=2 dx=2 dy=1 global_nx=2000 global_ny=500 wall_s=8.62787 MLUPS_total=57.9518 MLUPS_rank=28.975
+local_nx=1000 local_ny=500 steps=500 p=4 dx=2 dy=2 global_nx=2000 global_ny=1000 wall_s=9.40173 MLUPS_total=106.363 MLUPS_rank=26.590
+local_nx=1000 local_ny=500 steps=500 p=8 dx=4 dy=2 global_nx=4000 global_ny=1000 wall_s=11.3377 MLUPS_total=176.402 MLUPS_rank=22.050
+local_nx=1000 local_ny=500 steps=500 p=16 dx=4 dy=4 global_nx=4000 global_ny=2000 wall_s=16.1737 MLUPS_total=247.315 MLUPS_rank=15.457
+local_nx=1000 local_ny=500 steps=500 p=32 dx=8 dy=4 global_nx=8000 global_ny=2000 wall_s=17.7158 MLUPS_total=451.576 MLUPS_rank=14.111
+local_nx=1000 local_ny=500 steps=500 p=64 dx=8 dy=8 global_nx=8000 global_ny=4000 wall_s=17.8623 MLUPS_total=895.744 MLUPS_rank=13.996
+local_nx=1000 local_ny=500 steps=500 p=72 dx=9 dy=8 global_nx=9000 global_ny=4000 wall_s=17.9423 MLUPS_total=1003.21 MLUPS_rank=13.933
+#
+local_nx=2000 local_ny=1000 steps=200 p=1 dx=1 dy=1 global_nx=2000 global_ny=1000 wall_s=13.526 MLUPS_total=29.5727 MLUPS_rank=29.572
+local_nx=2000 local_ny=1000 steps=200 p=2 dx=2 dy=1 global_nx=4000 global_ny=1000 wall_s=13.8462 MLUPS_total=57.7777 MLUPS_rank=28.888
+local_nx=2000 local_ny=1000 steps=200 p=4 dx=2 dy=2 global_nx=4000 global_ny=2000 wall_s=15.0668 MLUPS_total=106.194 MLUPS_rank=26.548
+local_nx=2000 local_ny=1000 steps=200 p=8 dx=4 dy=2 global_nx=8000 global_ny=2000 wall_s=18.1884 MLUPS_total=175.937 MLUPS_rank=21.992
+local_nx=2000 local_ny=1000 steps=200 p=16 dx=4 dy=4 global_nx=8000 global_ny=4000 wall_s=25.5933 MLUPS_total=250.066 MLUPS_rank=15.629
+local_nx=2000 local_ny=1000 steps=200 p=32 dx=8 dy=4 global_nx=16000 global_ny=4000 wall_s=28.145 MLUPS_total=454.788 MLUPS_rank=14.212
+local_nx=2000 local_ny=1000 steps=200 p=64 dx=8 dy=8 global_nx=16000 global_ny=8000 wall_s=28.1873 MLUPS_total=908.211 MLUPS_rank=14.190
+local_nx=2000 local_ny=1000 steps=200 p=72 dx=9 dy=8 global_nx=18000 global_ny=8000 wall_s=28.2821 MLUPS_total=1018.31 MLUPS_rank=14.143
+#
+local_nx=4000 local_ny=2000 steps=100 p=1 dx=1 dy=1 global_nx=4000 global_ny=2000 wall_s=26.9943 MLUPS_total=29.6359 MLUPS_rank=29.635
+local_nx=4000 local_ny=2000 steps=100 p=2 dx=2 dy=1 global_nx=8000 global_ny=2000 wall_s=27.733 MLUPS_total=57.693 MLUPS_rank=28.846
+local_nx=4000 local_ny=2000 steps=100 p=4 dx=2 dy=2 global_nx=8000 global_ny=4000 wall_s=30.0524 MLUPS_total=106.481 MLUPS_rank=26.620
+local_nx=4000 local_ny=2000 steps=100 p=8 dx=4 dy=2 global_nx=16000 global_ny=4000 wall_s=36.4255 MLUPS_total=175.701 MLUPS_rank=21.962
+local_nx=4000 local_ny=2000 steps=100 p=16 dx=4 dy=4 global_nx=16000 global_ny=8000 wall_s=50.8256 MLUPS_total=251.842 MLUPS_rank=15.740
+local_nx=4000 local_ny=2000 steps=100 p=32 dx=8 dy=4 global_nx=32000 global_ny=8000 wall_s=56.2426 MLUPS_total=455.171 MLUPS_rank=14.224
+local_nx=4000 local_ny=2000 steps=100 p=64 dx=8 dy=8 global_nx=32000 global_ny=16000 wall_s=56.3062 MLUPS_total=909.314 MLUPS_rank=14.208
+local_nx=4000 local_ny=2000 steps=100 p=72 dx=9 dy=8 global_nx=36000 global_ny=16000 wall_s=56.2968 MLUPS_total=1023.15 MLUPS_rank=14.210
+#
+local_nx=200 local_ny=100 steps=8000 p=1 dx=1 dy=1 global_nx=200 global_ny=100 wall_s=2.40182 MLUPS_total=66.6162 MLUPS_rank=66.616
+local_nx=200 local_ny=100 steps=8000 p=2 dx=2 dy=1 global_nx=400 global_ny=100 wall_s=2.41623 MLUPS_total=132.437 MLUPS_rank=66.218
+local_nx=200 local_ny=100 steps=8000 p=4 dx=2 dy=2 global_nx=400 global_ny=200 wall_s=4.59529 MLUPS_total=139.273 MLUPS_rank=34.818
+local_nx=200 local_ny=100 steps=8000 p=8 dx=4 dy=2 global_nx=800 global_ny=200 wall_s=4.69739 MLUPS_total=272.492 MLUPS_rank=34.061
+local_nx=200 local_ny=100 steps=8000 p=16 dx=4 dy=4 global_nx=800 global_ny=400 wall_s=5.90887 MLUPS_total=433.247 MLUPS_rank=27.077
+local_nx=200 local_ny=100 steps=8000 p=32 dx=8 dy=4 global_nx=1600 global_ny=400 wall_s=7.02831 MLUPS_total=728.482 MLUPS_rank=22.765
+local_nx=200 local_ny=100 steps=8000 p=64 dx=8 dy=8 global_nx=1600 global_ny=800 wall_s=7.16079 MLUPS_total=1430.01 MLUPS_rank=22.343
+local_nx=200 local_ny=100 steps=8000 p=72 dx=9 dy=8 global_nx=1800 global_ny=800 wall_s=7.23544 MLUPS_total=1592.16 MLUPS_rank=22.113
+#
+local_nx=400 local_ny=200 steps=4000 p=1 dx=1 dy=1 global_nx=400 global_ny=200 wall_s=9.18098 MLUPS_total=34.8547 MLUPS_rank=34.854
+local_nx=400 local_ny=200 steps=4000 p=2 dx=2 dy=1 global_nx=800 global_ny=200 wall_s=9.4432 MLUPS_total=67.7736 MLUPS_rank=33.886
+local_nx=400 local_ny=200 steps=4000 p=4 dx=2 dy=2 global_nx=800 global_ny=400 wall_s=11.0568 MLUPS_total=115.765 MLUPS_rank=28.941
+local_nx=400 local_ny=200 steps=4000 p=8 dx=4 dy=2 global_nx=1600 global_ny=400 wall_s=14.023 MLUPS_total=182.557 MLUPS_rank=22.819
+local_nx=400 local_ny=200 steps=4000 p=16 dx=4 dy=4 global_nx=1600 global_ny=800 wall_s=20.0077 MLUPS_total=255.902 MLUPS_rank=15.993
+local_nx=400 local_ny=200 steps=4000 p=32 dx=8 dy=4 global_nx=3200 global_ny=800 wall_s=23.2478 MLUPS_total=440.472 MLUPS_rank=13.764
+local_nx=400 local_ny=200 steps=4000 p=64 dx=8 dy=8 global_nx=3200 global_ny=1600 wall_s=22.577 MLUPS_total=907.117 MLUPS_rank=14.173
+local_nx=400 local_ny=200 steps=4000 p=72 dx=9 dy=8 global_nx=3600 global_ny=1600 wall_s=23.0924 MLUPS_total=997.73 MLUPS_rank=13.857
+#
+local_nx=800 local_ny=400 steps=1000 p=1 dx=1 dy=1 global_nx=800 global_ny=400 wall_s=10.4594 MLUPS_total=30.5946 MLUPS_rank=30.594
+local_nx=800 local_ny=400 steps=1000 p=2 dx=2 dy=1 global_nx=1600 global_ny=400 wall_s=11.1018 MLUPS_total=57.6486 MLUPS_rank=28.824
+local_nx=800 local_ny=400 steps=1000 p=4 dx=2 dy=2 global_nx=1600 global_ny=800 wall_s=11.8619 MLUPS_total=107.908 MLUPS_rank=26.977
+local_nx=800 local_ny=400 steps=1000 p=8 dx=4 dy=2 global_nx=3200 global_ny=800 wall_s=14.6393 MLUPS_total=174.872 MLUPS_rank=21.859
+local_nx=800 local_ny=400 steps=1000 p=16 dx=4 dy=4 global_nx=3200 global_ny=1600 wall_s=20.969 MLUPS_total=244.17 MLUPS_rank=15.260
+local_nx=800 local_ny=400 steps=1000 p=32 dx=8 dy=4 global_nx=6400 global_ny=1600 wall_s=23.0434 MLUPS_total=444.379 MLUPS_rank=13.886
+local_nx=800 local_ny=400 steps=1000 p=64 dx=8 dy=8 global_nx=6400 global_ny=3200 wall_s=23.068 MLUPS_total=887.809 MLUPS_rank=13.872
+local_nx=800 local_ny=400 steps=1000 p=72 dx=9 dy=8 global_nx=7200 global_ny=3200 wall_s=22.9398 MLUPS_total=1004.37 MLUPS_rank=13.949
+#
+local_nx=1000 local_ny=500 steps=500 p=1 dx=1 dy=1 global_nx=1000 global_ny=500 wall_s=8.33973 MLUPS_total=29.977 MLUPS_rank=29.977
+local_nx=1000 local_ny=500 steps=500 p=2 dx=2 dy=1 global_nx=2000 global_ny=500 wall_s=8.64111 MLUPS_total=57.863 MLUPS_rank=28.931
+local_nx=1000 local_ny=500 steps=500 p=4 dx=2 dy=2 global_nx=2000 global_ny=1000 wall_s=9.2961 MLUPS_total=107.572 MLUPS_rank=26.893
+local_nx=1000 local_ny=500 steps=500 p=8 dx=4 dy=2 global_nx=4000 global_ny=1000 wall_s=11.3654 MLUPS_total=175.973 MLUPS_rank=21.996
+local_nx=1000 local_ny=500 steps=500 p=16 dx=4 dy=4 global_nx=4000 global_ny=2000 wall_s=16.3504 MLUPS_total=244.642 MLUPS_rank=15.290
+local_nx=1000 local_ny=500 steps=500 p=32 dx=8 dy=4 global_nx=8000 global_ny=2000 wall_s=17.8502 MLUPS_total=448.173 MLUPS_rank=14.005
+local_nx=1000 local_ny=500 steps=500 p=64 dx=8 dy=8 global_nx=8000 global_ny=4000 wall_s=17.7614 MLUPS_total=900.832 MLUPS_rank=14.075
+local_nx=1000 local_ny=500 steps=500 p=72 dx=9 dy=8 global_nx=9000 global_ny=4000 wall_s=17.8634 MLUPS_total=1007.65 MLUPS_rank=13.995
+#
+local_nx=2000 local_ny=1000 steps=200 p=1 dx=1 dy=1 global_nx=2000 global_ny=1000 wall_s=13.4955 MLUPS_total=29.6396 MLUPS_rank=29.639
+local_nx=2000 local_ny=1000 steps=200 p=2 dx=2 dy=1 global_nx=4000 global_ny=1000 wall_s=13.8917 MLUPS_total=57.5884 MLUPS_rank=28.794
+local_nx=2000 local_ny=1000 steps=200 p=4 dx=2 dy=2 global_nx=4000 global_ny=2000 wall_s=14.9902 MLUPS_total=106.737 MLUPS_rank=26.684
+local_nx=2000 local_ny=1000 steps=200 p=8 dx=4 dy=2 global_nx=8000 global_ny=2000 wall_s=18.1737 MLUPS_total=176.078 MLUPS_rank=22.009
+local_nx=2000 local_ny=1000 steps=200 p=16 dx=4 dy=4 global_nx=8000 global_ny=4000 wall_s=25.5108 MLUPS_total=250.874 MLUPS_rank=15.679
+local_nx=2000 local_ny=1000 steps=200 p=32 dx=8 dy=4 global_nx=16000 global_ny=4000 wall_s=28.1395 MLUPS_total=454.877 MLUPS_rank=14.214
+local_nx=2000 local_ny=1000 steps=200 p=64 dx=8 dy=8 global_nx=16000 global_ny=8000 wall_s=28.1756 MLUPS_total=908.588 MLUPS_rank=14.196
+local_nx=2000 local_ny=1000 steps=200 p=72 dx=9 dy=8 global_nx=18000 global_ny=8000 wall_s=28.2433 MLUPS_total=1019.71 MLUPS_rank=14.162
+#
+local_nx=4000 local_ny=2000 steps=100 p=1 dx=1 dy=1 global_nx=4000 global_ny=2000 wall_s=26.9707 MLUPS_total=29.6618 MLUPS_rank=29.661
+local_nx=4000 local_ny=2000 steps=100 p=2 dx=2 dy=1 global_nx=8000 global_ny=2000 wall_s=27.6799 MLUPS_total=57.8036 MLUPS_rank=28.901
+local_nx=4000 local_ny=2000 steps=100 p=4 dx=2 dy=2 global_nx=8000 global_ny=4000 wall_s=30.1751 MLUPS_total=106.048 MLUPS_rank=26.512
+local_nx=4000 local_ny=2000 steps=100 p=8 dx=4 dy=2 global_nx=16000 global_ny=4000 wall_s=36.3983 MLUPS_total=175.832 MLUPS_rank=21.979
+local_nx=4000 local_ny=2000 steps=100 p=16 dx=4 dy=4 global_nx=16000 global_ny=8000 wall_s=50.9473 MLUPS_total=251.24 MLUPS_rank=15.702
+local_nx=4000 local_ny=2000 steps=100 p=32 dx=8 dy=4 global_nx=32000 global_ny=8000 wall_s=56.1997 MLUPS_total=455.519 MLUPS_rank=14.234
+local_nx=4000 local_ny=2000 steps=100 p=64 dx=8 dy=8 global_nx=32000 global_ny=16000 wall_s=56.3342 MLUPS_total=908.862 MLUPS_rank=14.200
+local_nx=4000 local_ny=2000 steps=100 p=72 dx=9 dy=8 global_nx=36000 global_ny=16000 wall_s=56.2171 MLUPS_total=1024.6 MLUPS_rank=14.230
+#
+local_nx=200 local_ny=100 steps=8000 p=1 dx=1 dy=1 global_nx=200 global_ny=100 wall_s=2.40225 MLUPS_total=66.6042 MLUPS_rank=66.604
+local_nx=200 local_ny=100 steps=8000 p=2 dx=2 dy=1 global_nx=400 global_ny=100 wall_s=2.42154 MLUPS_total=132.147 MLUPS_rank=66.073
+local_nx=200 local_ny=100 steps=8000 p=4 dx=2 dy=2 global_nx=400 global_ny=200 wall_s=4.59632 MLUPS_total=139.242 MLUPS_rank=34.810
+local_nx=200 local_ny=100 steps=8000 p=8 dx=4 dy=2 global_nx=800 global_ny=200 wall_s=4.69621 MLUPS_total=272.56 MLUPS_rank=34.070
+local_nx=200 local_ny=100 steps=8000 p=16 dx=4 dy=4 global_nx=800 global_ny=400 wall_s=5.94781 MLUPS_total=430.41 MLUPS_rank=26.900
+local_nx=200 local_ny=100 steps=8000 p=32 dx=8 dy=4 global_nx=1600 global_ny=400 wall_s=7.03393 MLUPS_total=727.9 MLUPS_rank=22.746
+local_nx=200 local_ny=100 steps=8000 p=64 dx=8 dy=8 global_nx=1600 global_ny=800 wall_s=7.15838 MLUPS_total=1430.49 MLUPS_rank=22.351
+local_nx=200 local_ny=100 steps=8000 p=72 dx=9 dy=8 global_nx=1800 global_ny=800 wall_s=7.22393 MLUPS_total=1594.7 MLUPS_rank=22.148
+#
+local_nx=400 local_ny=200 steps=4000 p=1 dx=1 dy=1 global_nx=400 global_ny=200 wall_s=9.16455 MLUPS_total=34.9171 MLUPS_rank=34.917
+local_nx=400 local_ny=200 steps=4000 p=2 dx=2 dy=1 global_nx=800 global_ny=200 wall_s=9.7049 MLUPS_total=65.9461 MLUPS_rank=32.973
+local_nx=400 local_ny=200 steps=4000 p=4 dx=2 dy=2 global_nx=800 global_ny=400 wall_s=11.0561 MLUPS_total=115.773 MLUPS_rank=28.943
+local_nx=400 local_ny=200 steps=4000 p=8 dx=4 dy=2 global_nx=1600 global_ny=400 wall_s=13.9138 MLUPS_total=183.991 MLUPS_rank=22.998
+local_nx=400 local_ny=200 steps=4000 p=16 dx=4 dy=4 global_nx=1600 global_ny=800 wall_s=20.8946 MLUPS_total=245.04 MLUPS_rank=15.315
+local_nx=400 local_ny=200 steps=4000 p=32 dx=8 dy=4 global_nx=3200 global_ny=800 wall_s=22.3848 MLUPS_total=457.453 MLUPS_rank=14.295
+local_nx=400 local_ny=200 steps=4000 p=64 dx=8 dy=8 global_nx=3200 global_ny=1600 wall_s=23.1205 MLUPS_total=885.795 MLUPS_rank=13.840
+local_nx=400 local_ny=200 steps=4000 p=72 dx=9 dy=8 global_nx=3600 global_ny=1600 wall_s=24.1368 MLUPS_total=954.557 MLUPS_rank=13.257
+#
+local_nx=800 local_ny=400 steps=1000 p=1 dx=1 dy=1 global_nx=800 global_ny=400 wall_s=10.4797 MLUPS_total=30.5351 MLUPS_rank=30.535
+local_nx=800 local_ny=400 steps=1000 p=2 dx=2 dy=1 global_nx=1600 global_ny=400 wall_s=11.2617 MLUPS_total=56.83 MLUPS_rank=28.415
+local_nx=800 local_ny=400 steps=1000 p=4 dx=2 dy=2 global_nx=1600 global_ny=800 wall_s=12.0301 MLUPS_total=106.399 MLUPS_rank=26.599
+local_nx=800 local_ny=400 steps=1000 p=8 dx=4 dy=2 global_nx=3200 global_ny=800 wall_s=14.5794 MLUPS_total=175.59 MLUPS_rank=21.948
+local_nx=800 local_ny=400 steps=1000 p=16 dx=4 dy=4 global_nx=3200 global_ny=1600 wall_s=21.0594 MLUPS_total=243.122 MLUPS_rank=15.195
+local_nx=800 local_ny=400 steps=1000 p=32 dx=8 dy=4 global_nx=6400 global_ny=1600 wall_s=22.977 MLUPS_total=445.664 MLUPS_rank=13.927
+local_nx=800 local_ny=400 steps=1000 p=64 dx=8 dy=8 global_nx=6400 global_ny=3200 wall_s=22.9979 MLUPS_total=890.515 MLUPS_rank=13.914
+local_nx=800 local_ny=400 steps=1000 p=72 dx=9 dy=8 global_nx=7200 global_ny=3200 wall_s=22.9898 MLUPS_total=1002.19 MLUPS_rank=13.919
+#
+local_nx=1000 local_ny=500 steps=500 p=1 dx=1 dy=1 global_nx=1000 global_ny=500 wall_s=8.31112 MLUPS_total=30.0802 MLUPS_rank=30.080
+local_nx=1000 local_ny=500 steps=500 p=2 dx=2 dy=1 global_nx=2000 global_ny=500 wall_s=8.75098 MLUPS_total=57.1365 MLUPS_rank=28.568
+local_nx=1000 local_ny=500 steps=500 p=4 dx=2 dy=2 global_nx=2000 global_ny=1000 wall_s=9.39735 MLUPS_total=106.413 MLUPS_rank=26.603
+local_nx=1000 local_ny=500 steps=500 p=8 dx=4 dy=2 global_nx=4000 global_ny=1000 wall_s=11.6714 MLUPS_total=171.36 MLUPS_rank=21.420
+local_nx=1000 local_ny=500 steps=500 p=16 dx=4 dy=4 global_nx=4000 global_ny=2000 wall_s=16.1849 MLUPS_total=247.143 MLUPS_rank=15.446
+local_nx=1000 local_ny=500 steps=500 p=32 dx=8 dy=4 global_nx=8000 global_ny=2000 wall_s=17.8442 MLUPS_total=448.325 MLUPS_rank=14.010
+local_nx=1000 local_ny=500 steps=500 p=64 dx=8 dy=8 global_nx=8000 global_ny=4000 wall_s=17.7761 MLUPS_total=900.086 MLUPS_rank=14.063
+local_nx=1000 local_ny=500 steps=500 p=72 dx=9 dy=8 global_nx=9000 global_ny=4000 wall_s=17.8338 MLUPS_total=1009.32 MLUPS_rank=14.018
+#
+local_nx=2000 local_ny=1000 steps=200 p=1 dx=1 dy=1 global_nx=2000 global_ny=1000 wall_s=13.479 MLUPS_total=29.6758 MLUPS_rank=29.675
+local_nx=2000 local_ny=1000 steps=200 p=2 dx=2 dy=1 global_nx=4000 global_ny=1000 wall_s=13.8227 MLUPS_total=57.8757 MLUPS_rank=28.937
+local_nx=2000 local_ny=1000 steps=200 p=4 dx=2 dy=2 global_nx=4000 global_ny=2000 wall_s=15.0104 MLUPS_total=106.593 MLUPS_rank=26.648
+local_nx=2000 local_ny=1000 steps=200 p=8 dx=4 dy=2 global_nx=8000 global_ny=2000 wall_s=18.1674 MLUPS_total=176.14 MLUPS_rank=22.017
+local_nx=2000 local_ny=1000 steps=200 p=16 dx=4 dy=4 global_nx=8000 global_ny=4000 wall_s=25.4841 MLUPS_total=251.137 MLUPS_rank=15.696
+local_nx=2000 local_ny=1000 steps=200 p=32 dx=8 dy=4 global_nx=16000 global_ny=4000 wall_s=28.3291 MLUPS_total=451.832 MLUPS_rank=14.119
+local_nx=2000 local_ny=1000 steps=200 p=64 dx=8 dy=8 global_nx=16000 global_ny=8000 wall_s=28.0868 MLUPS_total=911.459 MLUPS_rank=14.241
+local_nx=2000 local_ny=1000 steps=200 p=72 dx=9 dy=8 global_nx=18000 global_ny=8000 wall_s=28.2955 MLUPS_total=1017.83 MLUPS_rank=14.136
+#
+local_nx=4000 local_ny=2000 steps=100 p=1 dx=1 dy=1 global_nx=4000 global_ny=2000 wall_s=26.956 MLUPS_total=29.678 MLUPS_rank=29.678
+local_nx=4000 local_ny=2000 steps=100 p=2 dx=2 dy=1 global_nx=8000 global_ny=2000 wall_s=27.7016 MLUPS_total=57.7584 MLUPS_rank=28.879
+local_nx=4000 local_ny=2000 steps=100 p=4 dx=2 dy=2 global_nx=8000 global_ny=4000 wall_s=30.1524 MLUPS_total=106.128 MLUPS_rank=26.532
+local_nx=4000 local_ny=2000 steps=100 p=8 dx=4 dy=2 global_nx=16000 global_ny=4000 wall_s=36.4093 MLUPS_total=175.779 MLUPS_rank=21.972
+local_nx=4000 local_ny=2000 steps=100 p=16 dx=4 dy=4 global_nx=16000 global_ny=8000 wall_s=50.743 MLUPS_total=252.251 MLUPS_rank=15.765
+local_nx=4000 local_ny=2000 steps=100 p=32 dx=8 dy=4 global_nx=32000 global_ny=8000 wall_s=56.275 MLUPS_total=454.909 MLUPS_rank=14.215
+local_nx=4000 local_ny=2000 steps=100 p=64 dx=8 dy=8 global_nx=32000 global_ny=16000 wall_s=56.3335 MLUPS_total=908.873 MLUPS_rank=14.201
+local_nx=4000 local_ny=2000 steps=100 p=72 dx=9 dy=8 global_nx=36000 global_ny=16000 wall_s=56.3045 MLUPS_total=1023.01 MLUPS_rank=14.208
+#
+local_nx=200 local_ny=100 steps=8000 p=1 dx=1 dy=1 global_nx=200 global_ny=100 wall_s=2.40363 MLUPS_total=66.5659 MLUPS_rank=66.565
+local_nx=200 local_ny=100 steps=8000 p=2 dx=2 dy=1 global_nx=400 global_ny=100 wall_s=2.42406 MLUPS_total=132.01 MLUPS_rank=66.005
+local_nx=200 local_ny=100 steps=8000 p=4 dx=2 dy=2 global_nx=400 global_ny=200 wall_s=4.59391 MLUPS_total=139.315 MLUPS_rank=34.828
+local_nx=200 local_ny=100 steps=8000 p=8 dx=4 dy=2 global_nx=800 global_ny=200 wall_s=4.66867 MLUPS_total=274.168 MLUPS_rank=34.271
+local_nx=200 local_ny=100 steps=8000 p=16 dx=4 dy=4 global_nx=800 global_ny=400 wall_s=5.91265 MLUPS_total=432.97 MLUPS_rank=27.060
+local_nx=200 local_ny=100 steps=8000 p=32 dx=8 dy=4 global_nx=1600 global_ny=400 wall_s=6.98977 MLUPS_total=732.499 MLUPS_rank=22.890
+local_nx=200 local_ny=100 steps=8000 p=64 dx=8 dy=8 global_nx=1600 global_ny=800 wall_s=7.14365 MLUPS_total=1433.44 MLUPS_rank=22.397
+local_nx=200 local_ny=100 steps=8000 p=72 dx=9 dy=8 global_nx=1800 global_ny=800 wall_s=7.22195 MLUPS_total=1595.14 MLUPS_rank=22.154
+#
+local_nx=400 local_ny=200 steps=4000 p=1 dx=1 dy=1 global_nx=400 global_ny=200 wall_s=9.16347 MLUPS_total=34.9213 MLUPS_rank=34.921
+local_nx=400 local_ny=200 steps=4000 p=2 dx=2 dy=1 global_nx=800 global_ny=200 wall_s=9.83653 MLUPS_total=65.0636 MLUPS_rank=32.531
+local_nx=400 local_ny=200 steps=4000 p=4 dx=2 dy=2 global_nx=800 global_ny=400 wall_s=11.1326 MLUPS_total=114.978 MLUPS_rank=28.744
+local_nx=400 local_ny=200 steps=4000 p=8 dx=4 dy=2 global_nx=1600 global_ny=400 wall_s=14.087 MLUPS_total=181.728 MLUPS_rank=22.716
+local_nx=400 local_ny=200 steps=4000 p=16 dx=4 dy=4 global_nx=1600 global_ny=800 wall_s=20.969 MLUPS_total=244.17 MLUPS_rank=15.260
+local_nx=400 local_ny=200 steps=4000 p=32 dx=8 dy=4 global_nx=3200 global_ny=800 wall_s=23.1769 MLUPS_total=441.819 MLUPS_rank=13.806
+local_nx=400 local_ny=200 steps=4000 p=64 dx=8 dy=8 global_nx=3200 global_ny=1600 wall_s=23.2766 MLUPS_total=879.852 MLUPS_rank=13.747
+local_nx=400 local_ny=200 steps=4000 p=72 dx=9 dy=8 global_nx=3600 global_ny=1600 wall_s=22.9776 MLUPS_total=1002.72 MLUPS_rank=13.926
+#
+local_nx=800 local_ny=400 steps=1000 p=1 dx=1 dy=1 global_nx=800 global_ny=400 wall_s=10.5213 MLUPS_total=30.4145 MLUPS_rank=30.414
+local_nx=800 local_ny=400 steps=1000 p=2 dx=2 dy=1 global_nx=1600 global_ny=400 wall_s=11.2678 MLUPS_total=56.7988 MLUPS_rank=28.399
+local_nx=800 local_ny=400 steps=1000 p=4 dx=2 dy=2 global_nx=1600 global_ny=800 wall_s=12.0084 MLUPS_total=106.592 MLUPS_rank=26.648
+local_nx=800 local_ny=400 steps=1000 p=8 dx=4 dy=2 global_nx=3200 global_ny=800 wall_s=14.5733 MLUPS_total=175.664 MLUPS_rank=21.958
+local_nx=800 local_ny=400 steps=1000 p=16 dx=4 dy=4 global_nx=3200 global_ny=1600 wall_s=20.9822 MLUPS_total=244.016 MLUPS_rank=15.251
+local_nx=800 local_ny=400 steps=1000 p=32 dx=8 dy=4 global_nx=6400 global_ny=1600 wall_s=23.0958 MLUPS_total=443.371 MLUPS_rank=13.855
+local_nx=800 local_ny=400 steps=1000 p=64 dx=8 dy=8 global_nx=6400 global_ny=3200 wall_s=23.199 MLUPS_total=882.797 MLUPS_rank=13.793
+local_nx=800 local_ny=400 steps=1000 p=72 dx=9 dy=8 global_nx=7200 global_ny=3200 wall_s=23.0769 MLUPS_total=998.402 MLUPS_rank=13.866
+#
+local_nx=1000 local_ny=500 steps=500 p=1 dx=1 dy=1 global_nx=1000 global_ny=500 wall_s=8.34565 MLUPS_total=29.9557 MLUPS_rank=29.955
+local_nx=1000 local_ny=500 steps=500 p=2 dx=2 dy=1 global_nx=2000 global_ny=500 wall_s=8.61239 MLUPS_total=58.0559 MLUPS_rank=29.027
+local_nx=1000 local_ny=500 steps=500 p=4 dx=2 dy=2 global_nx=2000 global_ny=1000 wall_s=9.4127 MLUPS_total=106.239 MLUPS_rank=26.559
+local_nx=1000 local_ny=500 steps=500 p=8 dx=4 dy=2 global_nx=4000 global_ny=1000 wall_s=11.3755 MLUPS_total=175.817 MLUPS_rank=21.977
+local_nx=1000 local_ny=500 steps=500 p=16 dx=4 dy=4 global_nx=4000 global_ny=2000 wall_s=16.2067 MLUPS_total=246.811 MLUPS_rank=15.425
+local_nx=1000 local_ny=500 steps=500 p=32 dx=8 dy=4 global_nx=8000 global_ny=2000 wall_s=17.7328 MLUPS_total=451.141 MLUPS_rank=14.098
+local_nx=1000 local_ny=500 steps=500 p=64 dx=8 dy=8 global_nx=8000 global_ny=4000 wall_s=17.7524 MLUPS_total=901.288 MLUPS_rank=14.082
+local_nx=1000 local_ny=500 steps=500 p=72 dx=9 dy=8 global_nx=9000 global_ny=4000 wall_s=17.8627 MLUPS_total=1007.69 MLUPS_rank=13.995
+#
+local_nx=2000 local_ny=1000 steps=200 p=1 dx=1 dy=1 global_nx=2000 global_ny=1000 wall_s=13.5211 MLUPS_total=29.5833 MLUPS_rank=29.583
+local_nx=2000 local_ny=1000 steps=200 p=2 dx=2 dy=1 global_nx=4000 global_ny=1000 wall_s=13.8258 MLUPS_total=57.863 MLUPS_rank=28.931
+local_nx=2000 local_ny=1000 steps=200 p=4 dx=2 dy=2 global_nx=4000 global_ny=2000 wall_s=15.1361 MLUPS_total=105.708 MLUPS_rank=26.427
+local_nx=2000 local_ny=1000 steps=200 p=8 dx=4 dy=2 global_nx=8000 global_ny=2000 wall_s=18.2015 MLUPS_total=175.81 MLUPS_rank=21.976
+local_nx=2000 local_ny=1000 steps=200 p=16 dx=4 dy=4 global_nx=8000 global_ny=4000 wall_s=25.5876 MLUPS_total=250.121 MLUPS_rank=15.632
+local_nx=2000 local_ny=1000 steps=200 p=32 dx=8 dy=4 global_nx=16000 global_ny=4000 wall_s=28.1207 MLUPS_total=455.18 MLUPS_rank=14.224
+local_nx=2000 local_ny=1000 steps=200 p=64 dx=8 dy=8 global_nx=16000 global_ny=8000 wall_s=28.1924 MLUPS_total=908.047 MLUPS_rank=14.188
+local_nx=2000 local_ny=1000 steps=200 p=72 dx=9 dy=8 global_nx=18000 global_ny=8000 wall_s=28.2629 MLUPS_total=1019 MLUPS_rank=14.152
+#
+local_nx=4000 local_ny=2000 steps=100 p=1 dx=1 dy=1 global_nx=4000 global_ny=2000 wall_s=26.9788 MLUPS_total=29.6529 MLUPS_rank=29.652
+local_nx=4000 local_ny=2000 steps=100 p=2 dx=2 dy=1 global_nx=8000 global_ny=2000 wall_s=27.7338 MLUPS_total=57.6913 MLUPS_rank=28.845
+local_nx=4000 local_ny=2000 steps=100 p=4 dx=2 dy=2 global_nx=8000 global_ny=4000 wall_s=30.0894 MLUPS_total=106.35 MLUPS_rank=26.587
+local_nx=4000 local_ny=2000 steps=100 p=8 dx=4 dy=2 global_nx=16000 global_ny=4000 wall_s=36.3011 MLUPS_total=176.303 MLUPS_rank=22.037
+local_nx=4000 local_ny=2000 steps=100 p=16 dx=4 dy=4 global_nx=16000 global_ny=8000 wall_s=50.7978 MLUPS_total=251.979 MLUPS_rank=15.748
+local_nx=4000 local_ny=2000 steps=100 p=32 dx=8 dy=4 global_nx=32000 global_ny=8000 wall_s=56.3319 MLUPS_total=454.449 MLUPS_rank=14.201
+local_nx=4000 local_ny=2000 steps=100 p=64 dx=8 dy=8 global_nx=32000 global_ny=16000 wall_s=56.35 MLUPS_total=908.607 MLUPS_rank=14.196
+local_nx=4000 local_ny=2000 steps=100 p=72 dx=9 dy=8 global_nx=36000 global_ny=16000 wall_s=56.2345 MLUPS_total=1024.28 MLUPS_rank=14.226
+#
+local_nx=200 local_ny=100 steps=8000 p=1 dx=1 dy=1 global_nx=200 global_ny=100 wall_s=2.40101 MLUPS_total=66.6387 MLUPS_rank=66.638
+local_nx=200 local_ny=100 steps=8000 p=2 dx=2 dy=1 global_nx=400 global_ny=100 wall_s=2.42111 MLUPS_total=132.171 MLUPS_rank=66.085
+local_nx=200 local_ny=100 steps=8000 p=4 dx=2 dy=2 global_nx=400 global_ny=200 wall_s=4.5914 MLUPS_total=139.391 MLUPS_rank=34.847
+local_nx=200 local_ny=100 steps=8000 p=8 dx=4 dy=2 global_nx=800 global_ny=200 wall_s=4.69595 MLUPS_total=272.576 MLUPS_rank=34.072
+local_nx=200 local_ny=100 steps=8000 p=16 dx=4 dy=4 global_nx=800 global_ny=400 wall_s=5.86356 MLUPS_total=436.595 MLUPS_rank=27.287
+local_nx=200 local_ny=100 steps=8000 p=32 dx=8 dy=4 global_nx=1600 global_ny=400 wall_s=7.03219 MLUPS_total=728.081 MLUPS_rank=22.752
+local_nx=200 local_ny=100 steps=8000 p=64 dx=8 dy=8 global_nx=1600 global_ny=800 wall_s=7.12962 MLUPS_total=1436.26 MLUPS_rank=22.441
+local_nx=200 local_ny=100 steps=8000 p=72 dx=9 dy=8 global_nx=1800 global_ny=800 wall_s=7.28072 MLUPS_total=1582.26 MLUPS_rank=21.975
+#
+local_nx=400 local_ny=200 steps=4000 p=1 dx=1 dy=1 global_nx=400 global_ny=200 wall_s=9.16702 MLUPS_total=34.9077 MLUPS_rank=34.907
+local_nx=400 local_ny=200 steps=4000 p=2 dx=2 dy=1 global_nx=800 global_ny=200 wall_s=9.50073 MLUPS_total=67.3632 MLUPS_rank=33.681
+local_nx=400 local_ny=200 steps=4000 p=4 dx=2 dy=2 global_nx=800 global_ny=400 wall_s=11.0545 MLUPS_total=115.79 MLUPS_rank=28.947
+local_nx=400 local_ny=200 steps=4000 p=8 dx=4 dy=2 global_nx=1600 global_ny=400 wall_s=14.038 MLUPS_total=182.362 MLUPS_rank=22.795
+local_nx=400 local_ny=200 steps=4000 p=16 dx=4 dy=4 global_nx=1600 global_ny=800 wall_s=20.0032 MLUPS_total=255.96 MLUPS_rank=15.997
+local_nx=400 local_ny=200 steps=4000 p=32 dx=8 dy=4 global_nx=3200 global_ny=800 wall_s=22.9304 MLUPS_total=446.569 MLUPS_rank=13.955
+local_nx=400 local_ny=200 steps=4000 p=64 dx=8 dy=8 global_nx=3200 global_ny=1600 wall_s=23.1106 MLUPS_total=886.174 MLUPS_rank=13.846
+local_nx=400 local_ny=200 steps=4000 p=72 dx=9 dy=8 global_nx=3600 global_ny=1600 wall_s=23.3212 MLUPS_total=987.943 MLUPS_rank=13.721
+#
+local_nx=800 local_ny=400 steps=1000 p=1 dx=1 dy=1 global_nx=800 global_ny=400 wall_s=10.5065 MLUPS_total=30.4573 MLUPS_rank=30.457
+local_nx=800 local_ny=400 steps=1000 p=2 dx=2 dy=1 global_nx=1600 global_ny=400 wall_s=11.1645 MLUPS_total=57.3245 MLUPS_rank=28.662
+local_nx=800 local_ny=400 steps=1000 p=4 dx=2 dy=2 global_nx=1600 global_ny=800 wall_s=12.0714 MLUPS_total=106.036 MLUPS_rank=26.509
+local_nx=800 local_ny=400 steps=1000 p=8 dx=4 dy=2 global_nx=3200 global_ny=800 wall_s=14.5918 MLUPS_total=175.441 MLUPS_rank=21.930
+local_nx=800 local_ny=400 steps=1000 p=16 dx=4 dy=4 global_nx=3200 global_ny=1600 wall_s=20.9416 MLUPS_total=244.49 MLUPS_rank=15.280
+local_nx=800 local_ny=400 steps=1000 p=32 dx=8 dy=4 global_nx=6400 global_ny=1600 wall_s=23.0711 MLUPS_total=443.845 MLUPS_rank=13.870
+local_nx=800 local_ny=400 steps=1000 p=64 dx=8 dy=8 global_nx=6400 global_ny=3200 wall_s=23.0158 MLUPS_total=889.822 MLUPS_rank=13.903
+local_nx=800 local_ny=400 steps=1000 p=72 dx=9 dy=8 global_nx=7200 global_ny=3200 wall_s=22.9186 MLUPS_total=1005.3 MLUPS_rank=13.962
+#
+local_nx=1000 local_ny=500 steps=500 p=1 dx=1 dy=1 global_nx=1000 global_ny=500 wall_s=8.37586 MLUPS_total=29.8477 MLUPS_rank=29.847
+local_nx=1000 local_ny=500 steps=500 p=2 dx=2 dy=1 global_nx=2000 global_ny=500 wall_s=8.82642 MLUPS_total=56.6481 MLUPS_rank=28.324
+local_nx=1000 local_ny=500 steps=500 p=4 dx=2 dy=2 global_nx=2000 global_ny=1000 wall_s=9.3912 MLUPS_total=106.483 MLUPS_rank=26.620
+local_nx=1000 local_ny=500 steps=500 p=8 dx=4 dy=2 global_nx=4000 global_ny=1000 wall_s=11.3376 MLUPS_total=176.404 MLUPS_rank=22.050
+local_nx=1000 local_ny=500 steps=500 p=16 dx=4 dy=4 global_nx=4000 global_ny=2000 wall_s=16.1612 MLUPS_total=247.507 MLUPS_rank=15.469
+local_nx=1000 local_ny=500 steps=500 p=32 dx=8 dy=4 global_nx=8000 global_ny=2000 wall_s=17.7649 MLUPS_total=450.327 MLUPS_rank=14.072
+local_nx=1000 local_ny=500 steps=500 p=64 dx=8 dy=8 global_nx=8000 global_ny=4000 wall_s=17.9565 MLUPS_total=891.04 MLUPS_rank=13.922
+local_nx=1000 local_ny=500 steps=500 p=72 dx=9 dy=8 global_nx=9000 global_ny=4000 wall_s=17.7674 MLUPS_total=1013.09 MLUPS_rank=14.070
+#
+local_nx=2000 local_ny=1000 steps=200 p=1 dx=1 dy=1 global_nx=2000 global_ny=1000 wall_s=13.5274 MLUPS_total=29.5697 MLUPS_rank=29.569
+local_nx=2000 local_ny=1000 steps=200 p=2 dx=2 dy=1 global_nx=4000 global_ny=1000 wall_s=13.8292 MLUPS_total=57.8486 MLUPS_rank=28.924
+local_nx=2000 local_ny=1000 steps=200 p=4 dx=2 dy=2 global_nx=4000 global_ny=2000 wall_s=14.9892 MLUPS_total=106.744 MLUPS_rank=26.686
+local_nx=2000 local_ny=1000 steps=200 p=8 dx=4 dy=2 global_nx=8000 global_ny=2000 wall_s=18.1917 MLUPS_total=175.904 MLUPS_rank=21.988
+local_nx=2000 local_ny=1000 steps=200 p=16 dx=4 dy=4 global_nx=8000 global_ny=4000 wall_s=25.5959 MLUPS_total=250.04 MLUPS_rank=15.627
+local_nx=2000 local_ny=1000 steps=200 p=32 dx=8 dy=4 global_nx=16000 global_ny=4000 wall_s=28.2399 MLUPS_total=453.259 MLUPS_rank=14.164
+local_nx=2000 local_ny=1000 steps=200 p=64 dx=8 dy=8 global_nx=16000 global_ny=8000 wall_s=28.144 MLUPS_total=909.608 MLUPS_rank=14.212
+local_nx=2000 local_ny=1000 steps=200 p=72 dx=9 dy=8 global_nx=18000 global_ny=8000 wall_s=28.3676 MLUPS_total=1015.24 MLUPS_rank=14.100
+#
+local_nx=4000 local_ny=2000 steps=100 p=1 dx=1 dy=1 global_nx=4000 global_ny=2000 wall_s=26.9662 MLUPS_total=29.6668 MLUPS_rank=29.666
+local_nx=4000 local_ny=2000 steps=100 p=2 dx=2 dy=1 global_nx=8000 global_ny=2000 wall_s=27.7424 MLUPS_total=57.6734 MLUPS_rank=28.836
+local_nx=4000 local_ny=2000 steps=100 p=4 dx=2 dy=2 global_nx=8000 global_ny=4000 wall_s=29.8044 MLUPS_total=107.367 MLUPS_rank=26.841
+local_nx=4000 local_ny=2000 steps=100 p=8 dx=4 dy=2 global_nx=16000 global_ny=4000 wall_s=36.2404 MLUPS_total=176.598 MLUPS_rank=22.074
+local_nx=4000 local_ny=2000 steps=100 p=16 dx=4 dy=4 global_nx=16000 global_ny=8000 wall_s=50.7542 MLUPS_total=252.196 MLUPS_rank=15.762
+local_nx=4000 local_ny=2000 steps=100 p=32 dx=8 dy=4 global_nx=32000 global_ny=8000 wall_s=56.3844 MLUPS_total=454.026 MLUPS_rank=14.188
+local_nx=4000 local_ny=2000 steps=100 p=64 dx=8 dy=8 global_nx=32000 global_ny=16000 wall_s=56.2001 MLUPS_total=911.03 MLUPS_rank=14.234
+local_nx=4000 local_ny=2000 steps=100 p=72 dx=9 dy=8 global_nx=36000 global_ny=16000 wall_s=56.2693 MLUPS_total=1023.65 MLUPS_rank=14.217
+#
+# done -- ven 29 mai 2026 13:30:40 CEST

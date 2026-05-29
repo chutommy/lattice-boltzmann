@@ -1,0 +1,272 @@
+# weak scaling (multinode) -- ven 29 mai 2026 13:43:23 CEST
+local_nx=200 local_ny=100 steps=8000 p=108 dx=12 dy=9 global_nx=2400 global_ny=900 nodes=2 wall_s=7.19517 MLUPS_total=2401.61 MLUPS_rank=22.237
+local_nx=200 local_ny=100 steps=8000 p=144 dx=12 dy=12 global_nx=2400 global_ny=1200 nodes=2 wall_s=7.62264 MLUPS_total=3022.57 MLUPS_rank=20.990
+local_nx=200 local_ny=100 steps=8000 p=180 dx=15 dy=12 global_nx=3000 global_ny=1200 nodes=3 wall_s=7.18858 MLUPS_total=4006.36 MLUPS_rank=22.257
+local_nx=200 local_ny=100 steps=8000 p=216 dx=18 dy=12 global_nx=3600 global_ny=1200 nodes=3 wall_s=7.66263 MLUPS_total=4510.2 MLUPS_rank=20.880
+local_nx=200 local_ny=100 steps=8000 p=288 dx=18 dy=16 global_nx=3600 global_ny=1600 nodes=4 wall_s=7.33157 MLUPS_total=6285.15 MLUPS_rank=21.823
+local_nx=200 local_ny=100 steps=8000 p=360 dx=20 dy=18 global_nx=4000 global_ny=1800 nodes=5 wall_s=7.32919 MLUPS_total=7858.99 MLUPS_rank=21.830
+local_nx=200 local_ny=100 steps=8000 p=432 dx=24 dy=18 global_nx=4800 global_ny=1800 nodes=6 wall_s=7.399 MLUPS_total=9341.8 MLUPS_rank=21.624
+local_nx=200 local_ny=100 steps=8000 p=576 dx=24 dy=24 global_nx=4800 global_ny=2400 nodes=8 wall_s=7.36293 MLUPS_total=12516.8 MLUPS_rank=21.730
+#
+local_nx=400 local_ny=200 steps=4000 p=108 dx=12 dy=9 global_nx=4800 global_ny=1800 nodes=2 wall_s=22.966 MLUPS_total=1504.83 MLUPS_rank=13.933
+local_nx=400 local_ny=200 steps=4000 p=144 dx=12 dy=12 global_nx=4800 global_ny=2400 nodes=2 wall_s=22.981 MLUPS_total=2005.13 MLUPS_rank=13.924
+local_nx=400 local_ny=200 steps=4000 p=180 dx=15 dy=12 global_nx=6000 global_ny=2400 nodes=3 wall_s=23.5957 MLUPS_total=2441.12 MLUPS_rank=13.561
+local_nx=400 local_ny=200 steps=4000 p=216 dx=18 dy=12 global_nx=7200 global_ny=2400 nodes=3 wall_s=23.5808 MLUPS_total=2931.19 MLUPS_rank=13.570
+local_nx=400 local_ny=200 steps=4000 p=288 dx=18 dy=16 global_nx=7200 global_ny=3200 nodes=4 wall_s=23.8422 MLUPS_total=3865.41 MLUPS_rank=13.421
+local_nx=400 local_ny=200 steps=4000 p=360 dx=20 dy=18 global_nx=8000 global_ny=3600 nodes=5 wall_s=23.2662 MLUPS_total=4951.39 MLUPS_rank=13.753
+local_nx=400 local_ny=200 steps=4000 p=432 dx=24 dy=18 global_nx=9600 global_ny=3600 nodes=6 wall_s=23.838 MLUPS_total=5799.16 MLUPS_rank=13.423
+local_nx=400 local_ny=200 steps=4000 p=576 dx=24 dy=24 global_nx=9600 global_ny=4800 nodes=8 wall_s=23.8544 MLUPS_total=7726.87 MLUPS_rank=13.414
+#
+local_nx=800 local_ny=400 steps=1000 p=108 dx=12 dy=9 global_nx=9600 global_ny=3600 nodes=2 wall_s=23.046 MLUPS_total=1499.61 MLUPS_rank=13.885
+local_nx=800 local_ny=400 steps=1000 p=144 dx=12 dy=12 global_nx=9600 global_ny=4800 nodes=2 wall_s=22.9353 MLUPS_total=2009.13 MLUPS_rank=13.952
+local_nx=800 local_ny=400 steps=1000 p=180 dx=15 dy=12 global_nx=12000 global_ny=4800 nodes=3 wall_s=23.5572 MLUPS_total=2445.11 MLUPS_rank=13.583
+local_nx=800 local_ny=400 steps=1000 p=216 dx=18 dy=12 global_nx=14400 global_ny=4800 nodes=3 wall_s=23.2979 MLUPS_total=2966.8 MLUPS_rank=13.735
+local_nx=800 local_ny=400 steps=1000 p=288 dx=18 dy=16 global_nx=14400 global_ny=6400 nodes=4 wall_s=23.2732 MLUPS_total=3959.91 MLUPS_rank=13.749
+local_nx=800 local_ny=400 steps=1000 p=360 dx=20 dy=18 global_nx=16000 global_ny=7200 nodes=5 wall_s=23.2749 MLUPS_total=4949.54 MLUPS_rank=13.748
+local_nx=800 local_ny=400 steps=1000 p=432 dx=24 dy=18 global_nx=19200 global_ny=7200 nodes=6 wall_s=23.2392 MLUPS_total=5948.56 MLUPS_rank=13.769
+local_nx=800 local_ny=400 steps=1000 p=576 dx=24 dy=24 global_nx=19200 global_ny=9600 nodes=8 wall_s=23.2938 MLUPS_total=7912.85 MLUPS_rank=13.737
+#
+local_nx=1000 local_ny=500 steps=500 p=108 dx=12 dy=9 global_nx=12000 global_ny=4500 nodes=2 wall_s=17.8481 MLUPS_total=1512.77 MLUPS_rank=14.007
+local_nx=1000 local_ny=500 steps=500 p=144 dx=12 dy=12 global_nx=12000 global_ny=6000 nodes=2 wall_s=17.8648 MLUPS_total=2015.14 MLUPS_rank=13.994
+local_nx=1000 local_ny=500 steps=500 p=180 dx=15 dy=12 global_nx=15000 global_ny=6000 nodes=3 wall_s=18.0974 MLUPS_total=2486.55 MLUPS_rank=13.814
+local_nx=1000 local_ny=500 steps=500 p=216 dx=18 dy=12 global_nx=18000 global_ny=6000 nodes=3 wall_s=17.9421 MLUPS_total=3009.69 MLUPS_rank=13.933
+local_nx=1000 local_ny=500 steps=500 p=288 dx=18 dy=16 global_nx=18000 global_ny=8000 nodes=4 wall_s=18.0633 MLUPS_total=3985.98 MLUPS_rank=13.840
+local_nx=1000 local_ny=500 steps=500 p=360 dx=20 dy=18 global_nx=20000 global_ny=9000 nodes=5 wall_s=18.2077 MLUPS_total=4942.97 MLUPS_rank=13.730
+local_nx=1000 local_ny=500 steps=500 p=432 dx=24 dy=18 global_nx=24000 global_ny=9000 nodes=6 wall_s=18.1957 MLUPS_total=5935.46 MLUPS_rank=13.739
+local_nx=1000 local_ny=500 steps=500 p=576 dx=24 dy=24 global_nx=24000 global_ny=12000 nodes=8 wall_s=18.241 MLUPS_total=7894.33 MLUPS_rank=13.705
+#
+local_nx=2000 local_ny=1000 steps=200 p=108 dx=12 dy=9 global_nx=24000 global_ny=9000 nodes=2 wall_s=28.1253 MLUPS_total=1535.98 MLUPS_rank=14.222
+local_nx=2000 local_ny=1000 steps=200 p=144 dx=12 dy=12 global_nx=24000 global_ny=12000 nodes=2 wall_s=28.2569 MLUPS_total=2038.44 MLUPS_rank=14.155
+local_nx=2000 local_ny=1000 steps=200 p=180 dx=15 dy=12 global_nx=30000 global_ny=12000 nodes=3 wall_s=28.805 MLUPS_total=2499.57 MLUPS_rank=13.886
+local_nx=2000 local_ny=1000 steps=200 p=216 dx=18 dy=12 global_nx=36000 global_ny=12000 nodes=3 wall_s=28.2095 MLUPS_total=3062.8 MLUPS_rank=14.179
+local_nx=2000 local_ny=1000 steps=200 p=288 dx=18 dy=16 global_nx=36000 global_ny=16000 nodes=4 wall_s=28.4366 MLUPS_total=4051.11 MLUPS_rank=14.066
+local_nx=2000 local_ny=1000 steps=200 p=360 dx=20 dy=18 global_nx=40000 global_ny=18000 nodes=5 wall_s=28.5284 MLUPS_total=5047.6 MLUPS_rank=14.021
+local_nx=2000 local_ny=1000 steps=200 p=432 dx=24 dy=18 global_nx=48000 global_ny=18000 nodes=6 wall_s=28.647 MLUPS_total=6032.05 MLUPS_rank=13.963
+local_nx=2000 local_ny=1000 steps=200 p=576 dx=24 dy=24 global_nx=48000 global_ny=24000 nodes=8 wall_s=28.6816 MLUPS_total=8033.04 MLUPS_rank=13.946
+#
+local_nx=4000 local_ny=2000 steps=100 p=108 dx=12 dy=9 global_nx=48000 global_ny=18000 nodes=2 wall_s=56.2997 MLUPS_total=1534.64 MLUPS_rank=14.209
+local_nx=4000 local_ny=2000 steps=100 p=144 dx=12 dy=12 global_nx=48000 global_ny=24000 nodes=2 wall_s=56.4777 MLUPS_total=2039.74 MLUPS_rank=14.164
+local_nx=4000 local_ny=2000 steps=100 p=180 dx=15 dy=12 global_nx=60000 global_ny=24000 nodes=3 wall_s=57.0612 MLUPS_total=2523.61 MLUPS_rank=14.020
+local_nx=4000 local_ny=2000 steps=100 p=216 dx=18 dy=12 global_nx=72000 global_ny=24000 nodes=3 wall_s=56.3857 MLUPS_total=3064.61 MLUPS_rank=14.188
+local_nx=4000 local_ny=2000 steps=100 p=288 dx=18 dy=16 global_nx=72000 global_ny=32000 nodes=4 wall_s=56.4624 MLUPS_total=4080.59 MLUPS_rank=14.168
+local_nx=4000 local_ny=2000 steps=100 p=360 dx=20 dy=18 global_nx=80000 global_ny=36000 nodes=5 wall_s=57.384 MLUPS_total=5018.82 MLUPS_rank=13.941
+local_nx=4000 local_ny=2000 steps=100 p=432 dx=24 dy=18 global_nx=96000 global_ny=36000 nodes=6 wall_s=57.3702 MLUPS_total=6024.04 MLUPS_rank=13.944
+local_nx=4000 local_ny=2000 steps=100 p=576 dx=24 dy=24 global_nx=96000 global_ny=48000 nodes=8 wall_s=57.392 MLUPS_total=8028.99 MLUPS_rank=13.939
+#
+local_nx=200 local_ny=100 steps=8000 p=108 dx=12 dy=9 global_nx=2400 global_ny=900 nodes=2 wall_s=7.23264 MLUPS_total=2389.17 MLUPS_rank=22.121
+local_nx=200 local_ny=100 steps=8000 p=144 dx=12 dy=12 global_nx=2400 global_ny=1200 nodes=2 wall_s=7.60125 MLUPS_total=3031.08 MLUPS_rank=21.049
+local_nx=200 local_ny=100 steps=8000 p=180 dx=15 dy=12 global_nx=3000 global_ny=1200 nodes=3 wall_s=7.17193 MLUPS_total=4015.66 MLUPS_rank=22.309
+local_nx=200 local_ny=100 steps=8000 p=216 dx=18 dy=12 global_nx=3600 global_ny=1200 nodes=3 wall_s=7.73048 MLUPS_total=4470.61 MLUPS_rank=20.697
+local_nx=200 local_ny=100 steps=8000 p=288 dx=18 dy=16 global_nx=3600 global_ny=1600 nodes=4 wall_s=7.31122 MLUPS_total=6302.64 MLUPS_rank=21.884
+local_nx=200 local_ny=100 steps=8000 p=360 dx=20 dy=18 global_nx=4000 global_ny=1800 nodes=5 wall_s=7.30465 MLUPS_total=7885.39 MLUPS_rank=21.903
+local_nx=200 local_ny=100 steps=8000 p=432 dx=24 dy=18 global_nx=4800 global_ny=1800 nodes=6 wall_s=7.37546 MLUPS_total=9371.62 MLUPS_rank=21.693
+local_nx=200 local_ny=100 steps=8000 p=576 dx=24 dy=24 global_nx=4800 global_ny=2400 nodes=8 wall_s=7.41741 MLUPS_total=12424.8 MLUPS_rank=21.570
+#
+local_nx=400 local_ny=200 steps=4000 p=108 dx=12 dy=9 global_nx=4800 global_ny=1800 nodes=2 wall_s=22.4952 MLUPS_total=1536.33 MLUPS_rank=14.225
+local_nx=400 local_ny=200 steps=4000 p=144 dx=12 dy=12 global_nx=4800 global_ny=2400 nodes=2 wall_s=23.8387 MLUPS_total=1932.99 MLUPS_rank=13.423
+local_nx=400 local_ny=200 steps=4000 p=180 dx=15 dy=12 global_nx=6000 global_ny=2400 nodes=3 wall_s=24.0973 MLUPS_total=2390.31 MLUPS_rank=13.279
+local_nx=400 local_ny=200 steps=4000 p=216 dx=18 dy=12 global_nx=7200 global_ny=2400 nodes=3 wall_s=23.2928 MLUPS_total=2967.44 MLUPS_rank=13.738
+local_nx=400 local_ny=200 steps=4000 p=288 dx=18 dy=16 global_nx=7200 global_ny=3200 nodes=4 wall_s=24.2014 MLUPS_total=3808.04 MLUPS_rank=13.222
+local_nx=400 local_ny=200 steps=4000 p=360 dx=20 dy=18 global_nx=8000 global_ny=3600 nodes=5 wall_s=24.1464 MLUPS_total=4770.89 MLUPS_rank=13.252
+local_nx=400 local_ny=200 steps=4000 p=432 dx=24 dy=18 global_nx=9600 global_ny=3600 nodes=6 wall_s=23.1375 MLUPS_total=5974.72 MLUPS_rank=13.830
+local_nx=400 local_ny=200 steps=4000 p=576 dx=24 dy=24 global_nx=9600 global_ny=4800 nodes=8 wall_s=24.7572 MLUPS_total=7445.11 MLUPS_rank=12.925
+#
+local_nx=800 local_ny=400 steps=1000 p=108 dx=12 dy=9 global_nx=9600 global_ny=3600 nodes=2 wall_s=22.9363 MLUPS_total=1506.78 MLUPS_rank=13.951
+local_nx=800 local_ny=400 steps=1000 p=144 dx=12 dy=12 global_nx=9600 global_ny=4800 nodes=2 wall_s=22.9592 MLUPS_total=2007.04 MLUPS_rank=13.937
+local_nx=800 local_ny=400 steps=1000 p=180 dx=15 dy=12 global_nx=12000 global_ny=4800 nodes=3 wall_s=23.2796 MLUPS_total=2474.27 MLUPS_rank=13.745
+local_nx=800 local_ny=400 steps=1000 p=216 dx=18 dy=12 global_nx=14400 global_ny=4800 nodes=3 wall_s=22.9825 MLUPS_total=3007.5 MLUPS_rank=13.923
+local_nx=800 local_ny=400 steps=1000 p=288 dx=18 dy=16 global_nx=14400 global_ny=6400 nodes=4 wall_s=23.3326 MLUPS_total=3949.84 MLUPS_rank=13.714
+local_nx=800 local_ny=400 steps=1000 p=360 dx=20 dy=18 global_nx=16000 global_ny=7200 nodes=5 wall_s=23.311 MLUPS_total=4941.87 MLUPS_rank=13.727
+local_nx=800 local_ny=400 steps=1000 p=432 dx=24 dy=18 global_nx=19200 global_ny=7200 nodes=6 wall_s=23.3806 MLUPS_total=5912.59 MLUPS_rank=13.686
+local_nx=800 local_ny=400 steps=1000 p=576 dx=24 dy=24 global_nx=19200 global_ny=9600 nodes=8 wall_s=23.4061 MLUPS_total=7874.85 MLUPS_rank=13.671
+#
+local_nx=1000 local_ny=500 steps=500 p=108 dx=12 dy=9 global_nx=12000 global_ny=4500 nodes=2 wall_s=17.8577 MLUPS_total=1511.95 MLUPS_rank=13.999
+local_nx=1000 local_ny=500 steps=500 p=144 dx=12 dy=12 global_nx=12000 global_ny=6000 nodes=2 wall_s=17.8521 MLUPS_total=2016.57 MLUPS_rank=14.003
+local_nx=1000 local_ny=500 steps=500 p=180 dx=15 dy=12 global_nx=15000 global_ny=6000 nodes=3 wall_s=18.2459 MLUPS_total=2466.31 MLUPS_rank=13.701
+local_nx=1000 local_ny=500 steps=500 p=216 dx=18 dy=12 global_nx=18000 global_ny=6000 nodes=3 wall_s=17.8485 MLUPS_total=3025.47 MLUPS_rank=14.006
+local_nx=1000 local_ny=500 steps=500 p=288 dx=18 dy=16 global_nx=18000 global_ny=8000 nodes=4 wall_s=17.9546 MLUPS_total=4010.11 MLUPS_rank=13.923
+local_nx=1000 local_ny=500 steps=500 p=360 dx=20 dy=18 global_nx=20000 global_ny=9000 nodes=5 wall_s=18.2437 MLUPS_total=4933.2 MLUPS_rank=13.703
+local_nx=1000 local_ny=500 steps=500 p=432 dx=24 dy=18 global_nx=24000 global_ny=9000 nodes=6 wall_s=18.1563 MLUPS_total=5948.35 MLUPS_rank=13.769
+local_nx=1000 local_ny=500 steps=500 p=576 dx=24 dy=24 global_nx=24000 global_ny=12000 nodes=8 wall_s=18.2878 MLUPS_total=7874.1 MLUPS_rank=13.670
+#
+local_nx=2000 local_ny=1000 steps=200 p=108 dx=12 dy=9 global_nx=24000 global_ny=9000 nodes=2 wall_s=28.0939 MLUPS_total=1537.7 MLUPS_rank=14.237
+local_nx=2000 local_ny=1000 steps=200 p=144 dx=12 dy=12 global_nx=24000 global_ny=12000 nodes=2 wall_s=28.2374 MLUPS_total=2039.85 MLUPS_rank=14.165
+local_nx=2000 local_ny=1000 steps=200 p=180 dx=15 dy=12 global_nx=30000 global_ny=12000 nodes=3 wall_s=28.7733 MLUPS_total=2502.32 MLUPS_rank=13.901
+local_nx=2000 local_ny=1000 steps=200 p=216 dx=18 dy=12 global_nx=36000 global_ny=12000 nodes=3 wall_s=28.198 MLUPS_total=3064.05 MLUPS_rank=14.185
+local_nx=2000 local_ny=1000 steps=200 p=288 dx=18 dy=16 global_nx=36000 global_ny=16000 nodes=4 wall_s=28.4218 MLUPS_total=4053.22 MLUPS_rank=14.073
+local_nx=2000 local_ny=1000 steps=200 p=360 dx=20 dy=18 global_nx=40000 global_ny=18000 nodes=5 wall_s=28.5929 MLUPS_total=5036.21 MLUPS_rank=13.989
+local_nx=2000 local_ny=1000 steps=200 p=432 dx=24 dy=18 global_nx=48000 global_ny=18000 nodes=6 wall_s=28.5623 MLUPS_total=6049.92 MLUPS_rank=14.004
+local_nx=2000 local_ny=1000 steps=200 p=576 dx=24 dy=24 global_nx=48000 global_ny=24000 nodes=8 wall_s=28.5722 MLUPS_total=8063.79 MLUPS_rank=13.999
+#
+local_nx=4000 local_ny=2000 steps=100 p=108 dx=12 dy=9 global_nx=48000 global_ny=18000 nodes=2 wall_s=56.19 MLUPS_total=1537.64 MLUPS_rank=14.237
+local_nx=4000 local_ny=2000 steps=100 p=144 dx=12 dy=12 global_nx=48000 global_ny=24000 nodes=2 wall_s=56.5659 MLUPS_total=2036.56 MLUPS_rank=14.142
+local_nx=4000 local_ny=2000 steps=100 p=180 dx=15 dy=12 global_nx=60000 global_ny=24000 nodes=3 wall_s=57.1459 MLUPS_total=2519.87 MLUPS_rank=13.999
+local_nx=4000 local_ny=2000 steps=100 p=216 dx=18 dy=12 global_nx=72000 global_ny=24000 nodes=3 wall_s=56.4246 MLUPS_total=3062.49 MLUPS_rank=14.178
+local_nx=4000 local_ny=2000 steps=100 p=288 dx=18 dy=16 global_nx=72000 global_ny=32000 nodes=4 wall_s=56.3893 MLUPS_total=4085.88 MLUPS_rank=14.187
+local_nx=4000 local_ny=2000 steps=100 p=360 dx=20 dy=18 global_nx=80000 global_ny=36000 nodes=5 wall_s=57.402 MLUPS_total=5017.25 MLUPS_rank=13.936
+local_nx=4000 local_ny=2000 steps=100 p=432 dx=24 dy=18 global_nx=96000 global_ny=36000 nodes=6 wall_s=57.4759 MLUPS_total=6012.95 MLUPS_rank=13.918
+local_nx=4000 local_ny=2000 steps=100 p=576 dx=24 dy=24 global_nx=96000 global_ny=48000 nodes=8 wall_s=57.3736 MLUPS_total=8031.57 MLUPS_rank=13.943
+#
+local_nx=200 local_ny=100 steps=8000 p=108 dx=12 dy=9 global_nx=2400 global_ny=900 nodes=2 wall_s=7.2318 MLUPS_total=2389.45 MLUPS_rank=22.124
+local_nx=200 local_ny=100 steps=8000 p=144 dx=12 dy=12 global_nx=2400 global_ny=1200 nodes=2 wall_s=7.79289 MLUPS_total=2956.54 MLUPS_rank=20.531
+local_nx=200 local_ny=100 steps=8000 p=180 dx=15 dy=12 global_nx=3000 global_ny=1200 nodes=3 wall_s=7.18322 MLUPS_total=4009.34 MLUPS_rank=22.274
+local_nx=200 local_ny=100 steps=8000 p=216 dx=18 dy=12 global_nx=3600 global_ny=1200 nodes=3 wall_s=7.72809 MLUPS_total=4472 MLUPS_rank=20.703
+local_nx=200 local_ny=100 steps=8000 p=288 dx=18 dy=16 global_nx=3600 global_ny=1600 nodes=4 wall_s=7.31023 MLUPS_total=6303.5 MLUPS_rank=21.887
+local_nx=200 local_ny=100 steps=8000 p=360 dx=20 dy=18 global_nx=4000 global_ny=1800 nodes=5 wall_s=7.91718 MLUPS_total=7275.32 MLUPS_rank=20.209
+local_nx=200 local_ny=100 steps=8000 p=432 dx=24 dy=18 global_nx=4800 global_ny=1800 nodes=6 wall_s=7.9151 MLUPS_total=8732.68 MLUPS_rank=20.214
+local_nx=200 local_ny=100 steps=8000 p=576 dx=24 dy=24 global_nx=4800 global_ny=2400 nodes=8 wall_s=7.40946 MLUPS_total=12438.2 MLUPS_rank=21.594
+#
+local_nx=400 local_ny=200 steps=4000 p=108 dx=12 dy=9 global_nx=4800 global_ny=1800 nodes=2 wall_s=23.3504 MLUPS_total=1480.06 MLUPS_rank=13.704
+local_nx=400 local_ny=200 steps=4000 p=144 dx=12 dy=12 global_nx=4800 global_ny=2400 nodes=2 wall_s=23.0597 MLUPS_total=1998.29 MLUPS_rank=13.877
+local_nx=400 local_ny=200 steps=4000 p=180 dx=15 dy=12 global_nx=6000 global_ny=2400 nodes=3 wall_s=23.606 MLUPS_total=2440.06 MLUPS_rank=13.555
+local_nx=400 local_ny=200 steps=4000 p=216 dx=18 dy=12 global_nx=7200 global_ny=2400 nodes=3 wall_s=23.1463 MLUPS_total=2986.22 MLUPS_rank=13.825
+local_nx=400 local_ny=200 steps=4000 p=288 dx=18 dy=16 global_nx=7200 global_ny=3200 nodes=4 wall_s=25.187 MLUPS_total=3659.03 MLUPS_rank=12.704
+local_nx=400 local_ny=200 steps=4000 p=360 dx=20 dy=18 global_nx=8000 global_ny=3600 nodes=5 wall_s=24.4432 MLUPS_total=4712.97 MLUPS_rank=13.091
+local_nx=400 local_ny=200 steps=4000 p=432 dx=24 dy=18 global_nx=9600 global_ny=3600 nodes=6 wall_s=23.8606 MLUPS_total=5793.65 MLUPS_rank=13.411
+local_nx=400 local_ny=200 steps=4000 p=576 dx=24 dy=24 global_nx=9600 global_ny=4800 nodes=8 wall_s=24.7181 MLUPS_total=7456.89 MLUPS_rank=12.945
+#
+local_nx=800 local_ny=400 steps=1000 p=108 dx=12 dy=9 global_nx=9600 global_ny=3600 nodes=2 wall_s=22.979 MLUPS_total=1503.98 MLUPS_rank=13.925
+local_nx=800 local_ny=400 steps=1000 p=144 dx=12 dy=12 global_nx=9600 global_ny=4800 nodes=2 wall_s=23.026 MLUPS_total=2001.21 MLUPS_rank=13.897
+local_nx=800 local_ny=400 steps=1000 p=180 dx=15 dy=12 global_nx=12000 global_ny=4800 nodes=3 wall_s=23.2518 MLUPS_total=2477.23 MLUPS_rank=13.762
+local_nx=800 local_ny=400 steps=1000 p=216 dx=18 dy=12 global_nx=14400 global_ny=4800 nodes=3 wall_s=22.9958 MLUPS_total=3005.77 MLUPS_rank=13.915
+local_nx=800 local_ny=400 steps=1000 p=288 dx=18 dy=16 global_nx=14400 global_ny=6400 nodes=4 wall_s=23.4398 MLUPS_total=3931.77 MLUPS_rank=13.651
+local_nx=800 local_ny=400 steps=1000 p=360 dx=20 dy=18 global_nx=16000 global_ny=7200 nodes=5 wall_s=23.2024 MLUPS_total=4965.01 MLUPS_rank=13.791
+local_nx=800 local_ny=400 steps=1000 p=432 dx=24 dy=18 global_nx=19200 global_ny=7200 nodes=6 wall_s=24.0763 MLUPS_total=5741.76 MLUPS_rank=13.291
+local_nx=800 local_ny=400 steps=1000 p=576 dx=24 dy=24 global_nx=19200 global_ny=9600 nodes=8 wall_s=23.2553 MLUPS_total=7925.95 MLUPS_rank=13.760
+#
+local_nx=1000 local_ny=500 steps=500 p=108 dx=12 dy=9 global_nx=12000 global_ny=4500 nodes=2 wall_s=17.7367 MLUPS_total=1522.26 MLUPS_rank=14.095
+local_nx=1000 local_ny=500 steps=500 p=144 dx=12 dy=12 global_nx=12000 global_ny=6000 nodes=2 wall_s=17.9007 MLUPS_total=2011.1 MLUPS_rank=13.965
+local_nx=1000 local_ny=500 steps=500 p=180 dx=15 dy=12 global_nx=15000 global_ny=6000 nodes=3 wall_s=18.1334 MLUPS_total=2481.61 MLUPS_rank=13.786
+local_nx=1000 local_ny=500 steps=500 p=216 dx=18 dy=12 global_nx=18000 global_ny=6000 nodes=3 wall_s=17.7068 MLUPS_total=3049.68 MLUPS_rank=14.118
+local_nx=1000 local_ny=500 steps=500 p=288 dx=18 dy=16 global_nx=18000 global_ny=8000 nodes=4 wall_s=18.1548 MLUPS_total=3965.89 MLUPS_rank=13.770
+local_nx=1000 local_ny=500 steps=500 p=360 dx=20 dy=18 global_nx=20000 global_ny=9000 nodes=5 wall_s=18.2588 MLUPS_total=4929.14 MLUPS_rank=13.692
+local_nx=1000 local_ny=500 steps=500 p=432 dx=24 dy=18 global_nx=24000 global_ny=9000 nodes=6 wall_s=18.1187 MLUPS_total=5960.68 MLUPS_rank=13.797
+local_nx=1000 local_ny=500 steps=500 p=576 dx=24 dy=24 global_nx=24000 global_ny=12000 nodes=8 wall_s=18.331 MLUPS_total=7855.54 MLUPS_rank=13.638
+#
+local_nx=2000 local_ny=1000 steps=200 p=108 dx=12 dy=9 global_nx=24000 global_ny=9000 nodes=2 wall_s=28.1447 MLUPS_total=1534.92 MLUPS_rank=14.212
+local_nx=2000 local_ny=1000 steps=200 p=144 dx=12 dy=12 global_nx=24000 global_ny=12000 nodes=2 wall_s=28.2135 MLUPS_total=2041.57 MLUPS_rank=14.177
+local_nx=2000 local_ny=1000 steps=200 p=180 dx=15 dy=12 global_nx=30000 global_ny=12000 nodes=3 wall_s=28.8672 MLUPS_total=2494.18 MLUPS_rank=13.856
+local_nx=2000 local_ny=1000 steps=200 p=216 dx=18 dy=12 global_nx=36000 global_ny=12000 nodes=3 wall_s=28.1932 MLUPS_total=3064.57 MLUPS_rank=14.187
+local_nx=2000 local_ny=1000 steps=200 p=288 dx=18 dy=16 global_nx=36000 global_ny=16000 nodes=4 wall_s=28.4026 MLUPS_total=4055.96 MLUPS_rank=14.083
+local_nx=2000 local_ny=1000 steps=200 p=360 dx=20 dy=18 global_nx=40000 global_ny=18000 nodes=5 wall_s=28.6091 MLUPS_total=5033.36 MLUPS_rank=13.981
+local_nx=2000 local_ny=1000 steps=200 p=432 dx=24 dy=18 global_nx=48000 global_ny=18000 nodes=6 wall_s=28.7919 MLUPS_total=6001.68 MLUPS_rank=13.892
+local_nx=2000 local_ny=1000 steps=200 p=576 dx=24 dy=24 global_nx=48000 global_ny=24000 nodes=8 wall_s=28.6363 MLUPS_total=8045.72 MLUPS_rank=13.968
+#
+local_nx=4000 local_ny=2000 steps=100 p=108 dx=12 dy=9 global_nx=48000 global_ny=18000 nodes=2 wall_s=56.2757 MLUPS_total=1535.3 MLUPS_rank=14.215
+local_nx=4000 local_ny=2000 steps=100 p=144 dx=12 dy=12 global_nx=48000 global_ny=24000 nodes=2 wall_s=56.5913 MLUPS_total=2035.65 MLUPS_rank=14.136
+local_nx=4000 local_ny=2000 steps=100 p=180 dx=15 dy=12 global_nx=60000 global_ny=24000 nodes=3 wall_s=57.0663 MLUPS_total=2523.38 MLUPS_rank=14.018
+local_nx=4000 local_ny=2000 steps=100 p=216 dx=18 dy=12 global_nx=72000 global_ny=24000 nodes=3 wall_s=56.3218 MLUPS_total=3068.08 MLUPS_rank=14.204
+local_nx=4000 local_ny=2000 steps=100 p=288 dx=18 dy=16 global_nx=72000 global_ny=32000 nodes=4 wall_s=56.3988 MLUPS_total=4085.19 MLUPS_rank=14.184
+local_nx=4000 local_ny=2000 steps=100 p=360 dx=20 dy=18 global_nx=80000 global_ny=36000 nodes=5 wall_s=57.371 MLUPS_total=5019.96 MLUPS_rank=13.944
+local_nx=4000 local_ny=2000 steps=100 p=432 dx=24 dy=18 global_nx=96000 global_ny=36000 nodes=6 wall_s=57.4582 MLUPS_total=6014.8 MLUPS_rank=13.923
+local_nx=4000 local_ny=2000 steps=100 p=576 dx=24 dy=24 global_nx=96000 global_ny=48000 nodes=8 wall_s=57.3377 MLUPS_total=8036.59 MLUPS_rank=13.952
+#
+local_nx=200 local_ny=100 steps=8000 p=108 dx=12 dy=9 global_nx=2400 global_ny=900 nodes=2 wall_s=7.24429 MLUPS_total=2385.33 MLUPS_rank=22.086
+local_nx=200 local_ny=100 steps=8000 p=144 dx=12 dy=12 global_nx=2400 global_ny=1200 nodes=2 wall_s=7.61651 MLUPS_total=3025.01 MLUPS_rank=21.007
+local_nx=200 local_ny=100 steps=8000 p=180 dx=15 dy=12 global_nx=3000 global_ny=1200 nodes=3 wall_s=7.17905 MLUPS_total=4011.67 MLUPS_rank=22.287
+local_nx=200 local_ny=100 steps=8000 p=216 dx=18 dy=12 global_nx=3600 global_ny=1200 nodes=3 wall_s=7.68073 MLUPS_total=4499.57 MLUPS_rank=20.831
+local_nx=200 local_ny=100 steps=8000 p=288 dx=18 dy=16 global_nx=3600 global_ny=1600 nodes=4 wall_s=7.28757 MLUPS_total=6323.1 MLUPS_rank=21.955
+local_nx=200 local_ny=100 steps=8000 p=360 dx=20 dy=18 global_nx=4000 global_ny=1800 nodes=5 wall_s=7.25827 MLUPS_total=7935.78 MLUPS_rank=22.043
+local_nx=200 local_ny=100 steps=8000 p=432 dx=24 dy=18 global_nx=4800 global_ny=1800 nodes=6 wall_s=7.90987 MLUPS_total=8738.44 MLUPS_rank=20.227
+local_nx=200 local_ny=100 steps=8000 p=576 dx=24 dy=24 global_nx=4800 global_ny=2400 nodes=8 wall_s=7.38213 MLUPS_total=12484.2 MLUPS_rank=21.673
+#
+local_nx=400 local_ny=200 steps=4000 p=108 dx=12 dy=9 global_nx=4800 global_ny=1800 nodes=2 wall_s=22.9996 MLUPS_total=1502.64 MLUPS_rank=13.913
+local_nx=400 local_ny=200 steps=4000 p=144 dx=12 dy=12 global_nx=4800 global_ny=2400 nodes=2 wall_s=24.2636 MLUPS_total=1899.14 MLUPS_rank=13.188
+local_nx=400 local_ny=200 steps=4000 p=180 dx=15 dy=12 global_nx=6000 global_ny=2400 nodes=3 wall_s=24.3914 MLUPS_total=2361.49 MLUPS_rank=13.119
+local_nx=400 local_ny=200 steps=4000 p=216 dx=18 dy=12 global_nx=7200 global_ny=2400 nodes=3 wall_s=25.4146 MLUPS_total=2719.7 MLUPS_rank=12.591
+local_nx=400 local_ny=200 steps=4000 p=288 dx=18 dy=16 global_nx=7200 global_ny=3200 nodes=4 wall_s=25.1439 MLUPS_total=3665.3 MLUPS_rank=12.726
+local_nx=400 local_ny=200 steps=4000 p=360 dx=20 dy=18 global_nx=8000 global_ny=3600 nodes=5 wall_s=23.1119 MLUPS_total=4984.46 MLUPS_rank=13.845
+local_nx=400 local_ny=200 steps=4000 p=432 dx=24 dy=18 global_nx=9600 global_ny=3600 nodes=6 wall_s=24.6061 MLUPS_total=5618.11 MLUPS_rank=13.004
+local_nx=400 local_ny=200 steps=4000 p=576 dx=24 dy=24 global_nx=9600 global_ny=4800 nodes=8 wall_s=24.5313 MLUPS_total=7513.66 MLUPS_rank=13.044
+#
+local_nx=800 local_ny=400 steps=1000 p=108 dx=12 dy=9 global_nx=9600 global_ny=3600 nodes=2 wall_s=22.9345 MLUPS_total=1506.9 MLUPS_rank=13.952
+local_nx=800 local_ny=400 steps=1000 p=144 dx=12 dy=12 global_nx=9600 global_ny=4800 nodes=2 wall_s=23.4068 MLUPS_total=1968.66 MLUPS_rank=13.671
+local_nx=800 local_ny=400 steps=1000 p=180 dx=15 dy=12 global_nx=12000 global_ny=4800 nodes=3 wall_s=23.5042 MLUPS_total=2450.63 MLUPS_rank=13.614
+local_nx=800 local_ny=400 steps=1000 p=216 dx=18 dy=12 global_nx=14400 global_ny=4800 nodes=3 wall_s=23.058 MLUPS_total=2997.66 MLUPS_rank=13.878
+local_nx=800 local_ny=400 steps=1000 p=288 dx=18 dy=16 global_nx=14400 global_ny=6400 nodes=4 wall_s=23.4189 MLUPS_total=3935.29 MLUPS_rank=13.664
+local_nx=800 local_ny=400 steps=1000 p=360 dx=20 dy=18 global_nx=16000 global_ny=7200 nodes=5 wall_s=23.1924 MLUPS_total=4967.15 MLUPS_rank=13.797
+local_nx=800 local_ny=400 steps=1000 p=432 dx=24 dy=18 global_nx=19200 global_ny=7200 nodes=6 wall_s=23.3776 MLUPS_total=5913.36 MLUPS_rank=13.688
+local_nx=800 local_ny=400 steps=1000 p=576 dx=24 dy=24 global_nx=19200 global_ny=9600 nodes=8 wall_s=23.3808 MLUPS_total=7883.4 MLUPS_rank=13.686
+#
+local_nx=1000 local_ny=500 steps=500 p=108 dx=12 dy=9 global_nx=12000 global_ny=4500 nodes=2 wall_s=17.7932 MLUPS_total=1517.43 MLUPS_rank=14.050
+local_nx=1000 local_ny=500 steps=500 p=144 dx=12 dy=12 global_nx=12000 global_ny=6000 nodes=2 wall_s=18.07 MLUPS_total=1992.26 MLUPS_rank=13.835
+local_nx=1000 local_ny=500 steps=500 p=180 dx=15 dy=12 global_nx=15000 global_ny=6000 nodes=3 wall_s=18.114 MLUPS_total=2484.27 MLUPS_rank=13.801
+local_nx=1000 local_ny=500 steps=500 p=216 dx=18 dy=12 global_nx=18000 global_ny=6000 nodes=3 wall_s=17.9607 MLUPS_total=3006.57 MLUPS_rank=13.919
+local_nx=1000 local_ny=500 steps=500 p=288 dx=18 dy=16 global_nx=18000 global_ny=8000 nodes=4 wall_s=18.1261 MLUPS_total=3972.16 MLUPS_rank=13.792
+local_nx=1000 local_ny=500 steps=500 p=360 dx=20 dy=18 global_nx=20000 global_ny=9000 nodes=5 wall_s=18.1531 MLUPS_total=4957.84 MLUPS_rank=13.771
+local_nx=1000 local_ny=500 steps=500 p=432 dx=24 dy=18 global_nx=24000 global_ny=9000 nodes=6 wall_s=18.2054 MLUPS_total=5932.3 MLUPS_rank=13.732
+local_nx=1000 local_ny=500 steps=500 p=576 dx=24 dy=24 global_nx=24000 global_ny=12000 nodes=8 wall_s=18.2665 MLUPS_total=7883.27 MLUPS_rank=13.686
+#
+local_nx=2000 local_ny=1000 steps=200 p=108 dx=12 dy=9 global_nx=24000 global_ny=9000 nodes=2 wall_s=28.1337 MLUPS_total=1535.52 MLUPS_rank=14.217
+local_nx=2000 local_ny=1000 steps=200 p=144 dx=12 dy=12 global_nx=24000 global_ny=12000 nodes=2 wall_s=28.2571 MLUPS_total=2038.42 MLUPS_rank=14.155
+local_nx=2000 local_ny=1000 steps=200 p=180 dx=15 dy=12 global_nx=30000 global_ny=12000 nodes=3 wall_s=28.8037 MLUPS_total=2499.68 MLUPS_rank=13.887
+local_nx=2000 local_ny=1000 steps=200 p=216 dx=18 dy=12 global_nx=36000 global_ny=12000 nodes=3 wall_s=28.1807 MLUPS_total=3065.92 MLUPS_rank=14.194
+local_nx=2000 local_ny=1000 steps=200 p=288 dx=18 dy=16 global_nx=36000 global_ny=16000 nodes=4 wall_s=28.4446 MLUPS_total=4049.98 MLUPS_rank=14.062
+local_nx=2000 local_ny=1000 steps=200 p=360 dx=20 dy=18 global_nx=40000 global_ny=18000 nodes=5 wall_s=28.5169 MLUPS_total=5049.64 MLUPS_rank=14.026
+local_nx=2000 local_ny=1000 steps=200 p=432 dx=24 dy=18 global_nx=48000 global_ny=18000 nodes=6 wall_s=28.5538 MLUPS_total=6051.73 MLUPS_rank=14.008
+local_nx=2000 local_ny=1000 steps=200 p=576 dx=24 dy=24 global_nx=48000 global_ny=24000 nodes=8 wall_s=28.6149 MLUPS_total=8051.76 MLUPS_rank=13.978
+#
+local_nx=4000 local_ny=2000 steps=100 p=108 dx=12 dy=9 global_nx=48000 global_ny=18000 nodes=2 wall_s=56.2728 MLUPS_total=1535.38 MLUPS_rank=14.216
+local_nx=4000 local_ny=2000 steps=100 p=144 dx=12 dy=12 global_nx=48000 global_ny=24000 nodes=2 wall_s=56.5616 MLUPS_total=2036.72 MLUPS_rank=14.143
+local_nx=4000 local_ny=2000 steps=100 p=180 dx=15 dy=12 global_nx=60000 global_ny=24000 nodes=3 wall_s=56.9749 MLUPS_total=2527.43 MLUPS_rank=14.041
+local_nx=4000 local_ny=2000 steps=100 p=216 dx=18 dy=12 global_nx=72000 global_ny=24000 nodes=3 wall_s=56.4196 MLUPS_total=3062.76 MLUPS_rank=14.179
+local_nx=4000 local_ny=2000 steps=100 p=288 dx=18 dy=16 global_nx=72000 global_ny=32000 nodes=4 wall_s=56.3278 MLUPS_total=4090.34 MLUPS_rank=14.202
+local_nx=4000 local_ny=2000 steps=100 p=360 dx=20 dy=18 global_nx=80000 global_ny=36000 nodes=5 wall_s=57.3012 MLUPS_total=5026.07 MLUPS_rank=13.961
+local_nx=4000 local_ny=2000 steps=100 p=432 dx=24 dy=18 global_nx=96000 global_ny=36000 nodes=6 wall_s=57.3385 MLUPS_total=6027.36 MLUPS_rank=13.952
+local_nx=4000 local_ny=2000 steps=100 p=576 dx=24 dy=24 global_nx=96000 global_ny=48000 nodes=8 wall_s=57.301 MLUPS_total=8041.74 MLUPS_rank=13.961
+#
+local_nx=200 local_ny=100 steps=8000 p=108 dx=12 dy=9 global_nx=2400 global_ny=900 nodes=2 wall_s=7.22635 MLUPS_total=2391.25 MLUPS_rank=22.141
+local_nx=200 local_ny=100 steps=8000 p=144 dx=12 dy=12 global_nx=2400 global_ny=1200 nodes=2 wall_s=7.54815 MLUPS_total=3052.4 MLUPS_rank=21.197
+local_nx=200 local_ny=100 steps=8000 p=180 dx=15 dy=12 global_nx=3000 global_ny=1200 nodes=3 wall_s=7.24983 MLUPS_total=3972.51 MLUPS_rank=22.069
+local_nx=200 local_ny=100 steps=8000 p=216 dx=18 dy=12 global_nx=3600 global_ny=1200 nodes=3 wall_s=7.72368 MLUPS_total=4474.55 MLUPS_rank=20.715
+local_nx=200 local_ny=100 steps=8000 p=288 dx=18 dy=16 global_nx=3600 global_ny=1600 nodes=4 wall_s=7.40595 MLUPS_total=6222.03 MLUPS_rank=21.604
+local_nx=200 local_ny=100 steps=8000 p=360 dx=20 dy=18 global_nx=4000 global_ny=1800 nodes=5 wall_s=7.25393 MLUPS_total=7940.52 MLUPS_rank=22.057
+local_nx=200 local_ny=100 steps=8000 p=432 dx=24 dy=18 global_nx=4800 global_ny=1800 nodes=6 wall_s=7.66678 MLUPS_total=9015.52 MLUPS_rank=20.869
+local_nx=200 local_ny=100 steps=8000 p=576 dx=24 dy=24 global_nx=4800 global_ny=2400 nodes=8 wall_s=7.45181 MLUPS_total=12367.5 MLUPS_rank=21.471
+#
+local_nx=400 local_ny=200 steps=4000 p=108 dx=12 dy=9 global_nx=4800 global_ny=1800 nodes=2 wall_s=22.9783 MLUPS_total=1504.03 MLUPS_rank=13.926
+local_nx=400 local_ny=200 steps=4000 p=144 dx=12 dy=12 global_nx=4800 global_ny=2400 nodes=2 wall_s=22.8413 MLUPS_total=2017.39 MLUPS_rank=14.009
+local_nx=400 local_ny=200 steps=4000 p=180 dx=15 dy=12 global_nx=6000 global_ny=2400 nodes=3 wall_s=24.0171 MLUPS_total=2398.29 MLUPS_rank=13.323
+local_nx=400 local_ny=200 steps=4000 p=216 dx=18 dy=12 global_nx=7200 global_ny=2400 nodes=3 wall_s=23.4183 MLUPS_total=2951.53 MLUPS_rank=13.664
+local_nx=400 local_ny=200 steps=4000 p=288 dx=18 dy=16 global_nx=7200 global_ny=3200 nodes=4 wall_s=24.24 MLUPS_total=3801.97 MLUPS_rank=13.201
+local_nx=400 local_ny=200 steps=4000 p=360 dx=20 dy=18 global_nx=8000 global_ny=3600 nodes=5 wall_s=23.1788 MLUPS_total=4970.06 MLUPS_rank=13.805
+local_nx=400 local_ny=200 steps=4000 p=432 dx=24 dy=18 global_nx=9600 global_ny=3600 nodes=6 wall_s=23.4494 MLUPS_total=5895.24 MLUPS_rank=13.646
+local_nx=400 local_ny=200 steps=4000 p=576 dx=24 dy=24 global_nx=9600 global_ny=4800 nodes=8 wall_s=24.1148 MLUPS_total=7643.42 MLUPS_rank=13.269
+#
+local_nx=800 local_ny=400 steps=1000 p=108 dx=12 dy=9 global_nx=9600 global_ny=3600 nodes=2 wall_s=22.8996 MLUPS_total=1509.2 MLUPS_rank=13.974
+local_nx=800 local_ny=400 steps=1000 p=144 dx=12 dy=12 global_nx=9600 global_ny=4800 nodes=2 wall_s=23.0179 MLUPS_total=2001.92 MLUPS_rank=13.902
+local_nx=800 local_ny=400 steps=1000 p=180 dx=15 dy=12 global_nx=12000 global_ny=4800 nodes=3 wall_s=23.2761 MLUPS_total=2474.64 MLUPS_rank=13.748
+local_nx=800 local_ny=400 steps=1000 p=216 dx=18 dy=12 global_nx=14400 global_ny=4800 nodes=3 wall_s=23.0872 MLUPS_total=2993.86 MLUPS_rank=13.860
+local_nx=800 local_ny=400 steps=1000 p=288 dx=18 dy=16 global_nx=14400 global_ny=6400 nodes=4 wall_s=23.6888 MLUPS_total=3890.44 MLUPS_rank=13.508
+local_nx=800 local_ny=400 steps=1000 p=360 dx=20 dy=18 global_nx=16000 global_ny=7200 nodes=5 wall_s=23.3186 MLUPS_total=4940.26 MLUPS_rank=13.722
+local_nx=800 local_ny=400 steps=1000 p=432 dx=24 dy=18 global_nx=19200 global_ny=7200 nodes=6 wall_s=23.6006 MLUPS_total=5857.48 MLUPS_rank=13.558
+local_nx=800 local_ny=400 steps=1000 p=576 dx=24 dy=24 global_nx=19200 global_ny=9600 nodes=8 wall_s=23.4553 MLUPS_total=7858.35 MLUPS_rank=13.642
+#
+local_nx=1000 local_ny=500 steps=500 p=108 dx=12 dy=9 global_nx=12000 global_ny=4500 nodes=2 wall_s=17.7248 MLUPS_total=1523.29 MLUPS_rank=14.104
+local_nx=1000 local_ny=500 steps=500 p=144 dx=12 dy=12 global_nx=12000 global_ny=6000 nodes=2 wall_s=17.9724 MLUPS_total=2003.08 MLUPS_rank=13.910
+local_nx=1000 local_ny=500 steps=500 p=180 dx=15 dy=12 global_nx=15000 global_ny=6000 nodes=3 wall_s=18.0859 MLUPS_total=2488.12 MLUPS_rank=13.822
+local_nx=1000 local_ny=500 steps=500 p=216 dx=18 dy=12 global_nx=18000 global_ny=6000 nodes=3 wall_s=17.7221 MLUPS_total=3047.04 MLUPS_rank=14.106
+local_nx=1000 local_ny=500 steps=500 p=288 dx=18 dy=16 global_nx=18000 global_ny=8000 nodes=4 wall_s=18.0739 MLUPS_total=3983.65 MLUPS_rank=13.832
+local_nx=1000 local_ny=500 steps=500 p=360 dx=20 dy=18 global_nx=20000 global_ny=9000 nodes=5 wall_s=18.2085 MLUPS_total=4942.76 MLUPS_rank=13.729
+local_nx=1000 local_ny=500 steps=500 p=432 dx=24 dy=18 global_nx=24000 global_ny=9000 nodes=6 wall_s=18.1103 MLUPS_total=5963.45 MLUPS_rank=13.804
+local_nx=1000 local_ny=500 steps=500 p=576 dx=24 dy=24 global_nx=24000 global_ny=12000 nodes=8 wall_s=18.2156 MLUPS_total=7905.29 MLUPS_rank=13.724
+#
+local_nx=2000 local_ny=1000 steps=200 p=108 dx=12 dy=9 global_nx=24000 global_ny=9000 nodes=2 wall_s=28.1227 MLUPS_total=1536.13 MLUPS_rank=14.223
+local_nx=2000 local_ny=1000 steps=200 p=144 dx=12 dy=12 global_nx=24000 global_ny=12000 nodes=2 wall_s=28.216 MLUPS_total=2041.39 MLUPS_rank=14.176
+local_nx=2000 local_ny=1000 steps=200 p=180 dx=15 dy=12 global_nx=30000 global_ny=12000 nodes=3 wall_s=28.8337 MLUPS_total=2497.08 MLUPS_rank=13.872
+local_nx=2000 local_ny=1000 steps=200 p=216 dx=18 dy=12 global_nx=36000 global_ny=12000 nodes=3 wall_s=28.1907 MLUPS_total=3064.84 MLUPS_rank=14.189
+local_nx=2000 local_ny=1000 steps=200 p=288 dx=18 dy=16 global_nx=36000 global_ny=16000 nodes=4 wall_s=28.4604 MLUPS_total=4047.72 MLUPS_rank=14.054
+local_nx=2000 local_ny=1000 steps=200 p=360 dx=20 dy=18 global_nx=40000 global_ny=18000 nodes=5 wall_s=28.5593 MLUPS_total=5042.13 MLUPS_rank=14.005
+local_nx=2000 local_ny=1000 steps=200 p=432 dx=24 dy=18 global_nx=48000 global_ny=18000 nodes=6 wall_s=28.597 MLUPS_total=6042.6 MLUPS_rank=13.987
+local_nx=2000 local_ny=1000 steps=200 p=576 dx=24 dy=24 global_nx=48000 global_ny=24000 nodes=8 wall_s=28.6218 MLUPS_total=8049.8 MLUPS_rank=13.975
+#
+local_nx=4000 local_ny=2000 steps=100 p=108 dx=12 dy=9 global_nx=48000 global_ny=18000 nodes=2 wall_s=56.3878 MLUPS_total=1532.25 MLUPS_rank=14.187
+local_nx=4000 local_ny=2000 steps=100 p=144 dx=12 dy=12 global_nx=48000 global_ny=24000 nodes=2 wall_s=56.4767 MLUPS_total=2039.78 MLUPS_rank=14.165
+local_nx=4000 local_ny=2000 steps=100 p=180 dx=15 dy=12 global_nx=60000 global_ny=24000 nodes=3 wall_s=57.109 MLUPS_total=2521.49 MLUPS_rank=14.008
+local_nx=4000 local_ny=2000 steps=100 p=216 dx=18 dy=12 global_nx=72000 global_ny=24000 nodes=3 wall_s=56.3655 MLUPS_total=3065.71 MLUPS_rank=14.193
+local_nx=4000 local_ny=2000 steps=100 p=288 dx=18 dy=16 global_nx=72000 global_ny=32000 nodes=4 wall_s=56.4124 MLUPS_total=4084.21 MLUPS_rank=14.181
+local_nx=4000 local_ny=2000 steps=100 p=360 dx=20 dy=18 global_nx=80000 global_ny=36000 nodes=5 wall_s=57.2575 MLUPS_total=5029.91 MLUPS_rank=13.971
+local_nx=4000 local_ny=2000 steps=100 p=432 dx=24 dy=18 global_nx=96000 global_ny=36000 nodes=6 wall_s=57.238 MLUPS_total=6037.95 MLUPS_rank=13.976
+local_nx=4000 local_ny=2000 steps=100 p=576 dx=24 dy=24 global_nx=96000 global_ny=48000 nodes=8 wall_s=57.2921 MLUPS_total=8042.99 MLUPS_rank=13.963
+#
+# done -- ven 29 mai 2026 16:28:31 CEST

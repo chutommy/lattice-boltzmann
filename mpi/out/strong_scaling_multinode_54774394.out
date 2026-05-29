@@ -1,0 +1,282 @@
+# strong scaling (multinode) -- ven 29 mai 2026 12:01:18 CEST
+nx=200 ny=100 steps=100000 p=108 nodes=2 wall_s=0.833078 MLUPS=2400.74
+nx=200 ny=100 steps=100000 p=144 nodes=2 wall_s=0.703206 MLUPS=2844.12
+nx=200 ny=100 steps=100000 p=216 nodes=3 wall_s=0.665878 MLUPS=3003.55
+nx=200 ny=100 steps=100000 p=288 nodes=4 wall_s=0.645433 MLUPS=3098.69
+nx=200 ny=100 steps=100000 p=432 nodes=6 wall_s=2.50922 MLUPS=797.06
+nx=200 ny=100 steps=100000 p=576 nodes=8 wall_s=1.49696 MLUPS=1336.04
+#
+nx=400 ny=200 steps=100000 p=108 nodes=2 wall_s=2.79109 MLUPS=2866.26
+nx=400 ny=200 steps=100000 p=144 nodes=2 wall_s=2.39797 MLUPS=3336.15
+nx=400 ny=200 steps=100000 p=216 nodes=3 wall_s=1.85918 MLUPS=4302.98
+nx=400 ny=200 steps=100000 p=288 nodes=4 wall_s=1.63084 MLUPS=4905.43
+nx=400 ny=200 steps=100000 p=432 nodes=6 wall_s=2.45194 MLUPS=3262.72
+nx=400 ny=200 steps=100000 p=576 nodes=8 wall_s=1.57391 MLUPS=5082.87
+#
+nx=800 ny=400 steps=50000 p=108 nodes=2 wall_s=5.00124 MLUPS=3199.21
+nx=800 ny=400 steps=50000 p=144 nodes=2 wall_s=4.26947 MLUPS=3747.54
+nx=800 ny=400 steps=50000 p=216 nodes=3 wall_s=2.97498 MLUPS=5378.19
+nx=800 ny=400 steps=50000 p=288 nodes=4 wall_s=2.16753 MLUPS=7381.67
+nx=800 ny=400 steps=50000 p=432 nodes=6 wall_s=1.56677 MLUPS=10212.1
+nx=800 ny=400 steps=50000 p=576 nodes=8 wall_s=1.44562 MLUPS=11067.9
+#
+nx=1000 ny=500 steps=10000 p=108 nodes=2 wall_s=1.4587 MLUPS=3427.72
+nx=1000 ny=500 steps=10000 p=144 nodes=2 wall_s=1.17325 MLUPS=4261.67
+nx=1000 ny=500 steps=10000 p=216 nodes=3 wall_s=1.13496 MLUPS=4405.45
+nx=1000 ny=500 steps=10000 p=288 nodes=4 wall_s=0.616143 MLUPS=8115
+nx=1000 ny=500 steps=10000 p=432 nodes=6 wall_s=0.462575 MLUPS=10809.1
+nx=1000 ny=500 steps=10000 p=576 nodes=8 wall_s=0.402584 MLUPS=12419.8
+#
+nx=2000 ny=1000 steps=10000 p=108 nodes=2 wall_s=7.69499 MLUPS=2599.1
+nx=2000 ny=1000 steps=10000 p=144 nodes=2 wall_s=4.85619 MLUPS=4118.46
+nx=2000 ny=1000 steps=10000 p=216 nodes=3 wall_s=3.13949 MLUPS=6370.46
+nx=2000 ny=1000 steps=10000 p=288 nodes=4 wall_s=2.24395 MLUPS=8912.84
+nx=2000 ny=1000 steps=10000 p=432 nodes=6 wall_s=1.51926 MLUPS=13164.3
+nx=2000 ny=1000 steps=10000 p=576 nodes=8 wall_s=1.24158 MLUPS=16108.5
+#
+nx=4000 ny=2000 steps=5000 p=108 nodes=2 wall_s=27.9575 MLUPS=1430.74
+nx=4000 ny=2000 steps=5000 p=144 nodes=2 wall_s=20.2765 MLUPS=1972.73
+nx=4000 ny=2000 steps=5000 p=216 nodes=3 wall_s=13.4501 MLUPS=2973.96
+nx=4000 ny=2000 steps=5000 p=288 nodes=4 wall_s=9.13867 MLUPS=4377.01
+nx=4000 ny=2000 steps=5000 p=432 nodes=6 wall_s=4.00989 MLUPS=9975.35
+nx=4000 ny=2000 steps=5000 p=576 nodes=8 wall_s=2.47284 MLUPS=16175.7
+#
+nx=8000 ny=4000 steps=2000 p=108 nodes=2 wall_s=42.6313 MLUPS=1501.25
+nx=8000 ny=4000 steps=2000 p=144 nodes=2 wall_s=32.3134 MLUPS=1980.6
+nx=8000 ny=4000 steps=2000 p=216 nodes=3 wall_s=22.1881 MLUPS=2884.42
+nx=8000 ny=4000 steps=2000 p=288 nodes=4 wall_s=16.5666 MLUPS=3863.18
+nx=8000 ny=4000 steps=2000 p=432 nodes=6 wall_s=11.2424 MLUPS=5692.73
+nx=8000 ny=4000 steps=2000 p=576 nodes=8 wall_s=8.58017 MLUPS=7459.06
+#
+nx=16000 ny=8000 steps=400 p=108 nodes=2 wall_s=33.7598 MLUPS=1516.6
+nx=16000 ny=8000 steps=400 p=144 nodes=2 wall_s=25.3196 MLUPS=2022.15
+nx=16000 ny=8000 steps=400 p=216 nodes=3 wall_s=17.4159 MLUPS=2939.85
+nx=16000 ny=8000 steps=400 p=288 nodes=4 wall_s=12.9429 MLUPS=3955.84
+nx=16000 ny=8000 steps=400 p=432 nodes=6 wall_s=8.7118 MLUPS=5877.08
+nx=16000 ny=8000 steps=400 p=576 nodes=8 wall_s=6.51162 MLUPS=7862.87
+#
+nx=200 ny=100 steps=100000 p=108 nodes=2 wall_s=0.820998 MLUPS=2436.06
+nx=200 ny=100 steps=100000 p=144 nodes=2 wall_s=0.715549 MLUPS=2795.06
+nx=200 ny=100 steps=100000 p=216 nodes=3 wall_s=0.666662 MLUPS=3000.02
+nx=200 ny=100 steps=100000 p=288 nodes=4 wall_s=1.16674 MLUPS=1714.18
+nx=200 ny=100 steps=100000 p=432 nodes=6 wall_s=2.20472 MLUPS=907.144
+nx=200 ny=100 steps=100000 p=576 nodes=8 wall_s=1.5738 MLUPS=1270.81
+#
+nx=400 ny=200 steps=100000 p=108 nodes=2 wall_s=2.78965 MLUPS=2867.75
+nx=400 ny=200 steps=100000 p=144 nodes=2 wall_s=2.40062 MLUPS=3332.47
+nx=400 ny=200 steps=100000 p=216 nodes=3 wall_s=1.9565 MLUPS=4088.94
+nx=400 ny=200 steps=100000 p=288 nodes=4 wall_s=1.67877 MLUPS=4765.41
+nx=400 ny=200 steps=100000 p=432 nodes=6 wall_s=2.23259 MLUPS=3583.29
+nx=400 ny=200 steps=100000 p=576 nodes=8 wall_s=1.56917 MLUPS=5098.23
+#
+nx=800 ny=400 steps=50000 p=108 nodes=2 wall_s=4.83923 MLUPS=3306.31
+nx=800 ny=400 steps=50000 p=144 nodes=2 wall_s=3.85018 MLUPS=4155.65
+nx=800 ny=400 steps=50000 p=216 nodes=3 wall_s=2.62262 MLUPS=6100.77
+nx=800 ny=400 steps=50000 p=288 nodes=4 wall_s=2.3214 MLUPS=6892.38
+nx=800 ny=400 steps=50000 p=432 nodes=6 wall_s=1.57407 MLUPS=10164.7
+nx=800 ny=400 steps=50000 p=576 nodes=8 wall_s=1.36139 MLUPS=11752.7
+#
+nx=1000 ny=500 steps=10000 p=108 nodes=2 wall_s=1.46902 MLUPS=3403.62
+nx=1000 ny=500 steps=10000 p=144 nodes=2 wall_s=1.16274 MLUPS=4300.2
+nx=1000 ny=500 steps=10000 p=216 nodes=3 wall_s=0.846145 MLUPS=5909.15
+nx=1000 ny=500 steps=10000 p=288 nodes=4 wall_s=0.612341 MLUPS=8165.38
+nx=1000 ny=500 steps=10000 p=432 nodes=6 wall_s=0.454848 MLUPS=10992.7
+nx=1000 ny=500 steps=10000 p=576 nodes=8 wall_s=0.406134 MLUPS=12311.2
+#
+nx=2000 ny=1000 steps=10000 p=108 nodes=2 wall_s=7.72026 MLUPS=2590.59
+nx=2000 ny=1000 steps=10000 p=144 nodes=2 wall_s=4.87901 MLUPS=4099.2
+nx=2000 ny=1000 steps=10000 p=216 nodes=3 wall_s=3.01402 MLUPS=6635.67
+nx=2000 ny=1000 steps=10000 p=288 nodes=4 wall_s=2.21052 MLUPS=9047.64
+nx=2000 ny=1000 steps=10000 p=432 nodes=6 wall_s=1.79722 MLUPS=11128.3
+nx=2000 ny=1000 steps=10000 p=576 nodes=8 wall_s=1.18203 MLUPS=16920
+#
+nx=4000 ny=2000 steps=5000 p=108 nodes=2 wall_s=26.659 MLUPS=1500.43
+nx=4000 ny=2000 steps=5000 p=144 nodes=2 wall_s=20.4341 MLUPS=1957.52
+nx=4000 ny=2000 steps=5000 p=216 nodes=3 wall_s=13.3317 MLUPS=3000.36
+nx=4000 ny=2000 steps=5000 p=288 nodes=4 wall_s=9.10368 MLUPS=4393.83
+nx=4000 ny=2000 steps=5000 p=432 nodes=6 wall_s=3.84602 MLUPS=10400.4
+nx=4000 ny=2000 steps=5000 p=576 nodes=8 wall_s=2.71185 MLUPS=14750.1
+#
+nx=8000 ny=4000 steps=2000 p=108 nodes=2 wall_s=42.9474 MLUPS=1490.19
+nx=8000 ny=4000 steps=2000 p=144 nodes=2 wall_s=32.2145 MLUPS=1986.68
+nx=8000 ny=4000 steps=2000 p=216 nodes=3 wall_s=21.9209 MLUPS=2919.58
+nx=8000 ny=4000 steps=2000 p=288 nodes=4 wall_s=16.68 MLUPS=3836.94
+nx=8000 ny=4000 steps=2000 p=432 nodes=6 wall_s=12.044 MLUPS=5313.84
+nx=8000 ny=4000 steps=2000 p=576 nodes=8 wall_s=8.22207 MLUPS=7783.93
+#
+nx=16000 ny=8000 steps=400 p=108 nodes=2 wall_s=33.8024 MLUPS=1514.68
+nx=16000 ny=8000 steps=400 p=144 nodes=2 wall_s=25.3711 MLUPS=2018.05
+nx=16000 ny=8000 steps=400 p=216 nodes=3 wall_s=17.3977 MLUPS=2942.92
+nx=16000 ny=8000 steps=400 p=288 nodes=4 wall_s=13.1142 MLUPS=3904.17
+nx=16000 ny=8000 steps=400 p=432 nodes=6 wall_s=8.64696 MLUPS=5921.16
+nx=16000 ny=8000 steps=400 p=576 nodes=8 wall_s=6.46748 MLUPS=7916.54
+#
+nx=200 ny=100 steps=100000 p=108 nodes=2 wall_s=0.816914 MLUPS=2448.24
+nx=200 ny=100 steps=100000 p=144 nodes=2 wall_s=0.714464 MLUPS=2799.3
+nx=200 ny=100 steps=100000 p=216 nodes=3 wall_s=0.669972 MLUPS=2985.2
+nx=200 ny=100 steps=100000 p=288 nodes=4 wall_s=0.651706 MLUPS=3068.87
+nx=200 ny=100 steps=100000 p=432 nodes=6 wall_s=2.36139 MLUPS=846.958
+nx=200 ny=100 steps=100000 p=576 nodes=8 wall_s=1.60877 MLUPS=1243.19
+#
+nx=400 ny=200 steps=100000 p=108 nodes=2 wall_s=2.78929 MLUPS=2868.11
+nx=400 ny=200 steps=100000 p=144 nodes=2 wall_s=2.51216 MLUPS=3184.51
+nx=400 ny=200 steps=100000 p=216 nodes=3 wall_s=1.86599 MLUPS=4287.27
+nx=400 ny=200 steps=100000 p=288 nodes=4 wall_s=1.63109 MLUPS=4904.7
+nx=400 ny=200 steps=100000 p=432 nodes=6 wall_s=2.92857 MLUPS=2731.71
+nx=400 ny=200 steps=100000 p=576 nodes=8 wall_s=1.83798 MLUPS=4352.6
+#
+nx=800 ny=400 steps=50000 p=108 nodes=2 wall_s=4.83888 MLUPS=3306.55
+nx=800 ny=400 steps=50000 p=144 nodes=2 wall_s=5.28138 MLUPS=3029.51
+nx=800 ny=400 steps=50000 p=216 nodes=3 wall_s=2.63213 MLUPS=6078.74
+nx=800 ny=400 steps=50000 p=288 nodes=4 wall_s=2.08237 MLUPS=7683.57
+nx=800 ny=400 steps=50000 p=432 nodes=6 wall_s=2.20585 MLUPS=7253.43
+nx=800 ny=400 steps=50000 p=576 nodes=8 wall_s=1.36061 MLUPS=11759.4
+#
+nx=1000 ny=500 steps=10000 p=108 nodes=2 wall_s=1.45842 MLUPS=3428.37
+nx=1000 ny=500 steps=10000 p=144 nodes=2 wall_s=1.28768 MLUPS=3882.95
+nx=1000 ny=500 steps=10000 p=216 nodes=3 wall_s=0.852403 MLUPS=5865.77
+nx=1000 ny=500 steps=10000 p=288 nodes=4 wall_s=0.620342 MLUPS=8060.07
+nx=1000 ny=500 steps=10000 p=432 nodes=6 wall_s=0.453533 MLUPS=11024.6
+nx=1000 ny=500 steps=10000 p=576 nodes=8 wall_s=0.40265 MLUPS=12417.7
+#
+nx=2000 ny=1000 steps=10000 p=108 nodes=2 wall_s=7.71997 MLUPS=2590.68
+nx=2000 ny=1000 steps=10000 p=144 nodes=2 wall_s=5.21045 MLUPS=3838.44
+nx=2000 ny=1000 steps=10000 p=216 nodes=3 wall_s=3.29146 MLUPS=6076.33
+nx=2000 ny=1000 steps=10000 p=288 nodes=4 wall_s=2.22302 MLUPS=8996.77
+nx=2000 ny=1000 steps=10000 p=432 nodes=6 wall_s=1.55786 MLUPS=12838.1
+nx=2000 ny=1000 steps=10000 p=576 nodes=8 wall_s=1.23332 MLUPS=16216.4
+#
+nx=4000 ny=2000 steps=5000 p=108 nodes=2 wall_s=26.8385 MLUPS=1490.39
+nx=4000 ny=2000 steps=5000 p=144 nodes=2 wall_s=20.0179 MLUPS=1998.21
+nx=4000 ny=2000 steps=5000 p=216 nodes=3 wall_s=12.826 MLUPS=3118.66
+nx=4000 ny=2000 steps=5000 p=288 nodes=4 wall_s=8.78707 MLUPS=4552.14
+nx=4000 ny=2000 steps=5000 p=432 nodes=6 wall_s=4.09933 MLUPS=9757.7
+nx=4000 ny=2000 steps=5000 p=576 nodes=8 wall_s=2.95539 MLUPS=13534.6
+#
+nx=8000 ny=4000 steps=2000 p=108 nodes=2 wall_s=42.8881 MLUPS=1492.25
+nx=8000 ny=4000 steps=2000 p=144 nodes=2 wall_s=32.3642 MLUPS=1977.5
+nx=8000 ny=4000 steps=2000 p=216 nodes=3 wall_s=22.151 MLUPS=2889.26
+nx=8000 ny=4000 steps=2000 p=288 nodes=4 wall_s=16.8758 MLUPS=3792.42
+nx=8000 ny=4000 steps=2000 p=432 nodes=6 wall_s=10.7813 MLUPS=5936.2
+nx=8000 ny=4000 steps=2000 p=576 nodes=8 wall_s=8.44569 MLUPS=7577.83
+#
+nx=16000 ny=8000 steps=400 p=108 nodes=2 wall_s=33.7878 MLUPS=1515.34
+nx=16000 ny=8000 steps=400 p=144 nodes=2 wall_s=25.3667 MLUPS=2018.4
+nx=16000 ny=8000 steps=400 p=216 nodes=3 wall_s=17.2825 MLUPS=2962.54
+nx=16000 ny=8000 steps=400 p=288 nodes=4 wall_s=12.9305 MLUPS=3959.64
+nx=16000 ny=8000 steps=400 p=432 nodes=6 wall_s=8.72814 MLUPS=5866.09
+nx=16000 ny=8000 steps=400 p=576 nodes=8 wall_s=6.53634 MLUPS=7833.13
+#
+nx=200 ny=100 steps=100000 p=108 nodes=2 wall_s=0.820764 MLUPS=2436.75
+nx=200 ny=100 steps=100000 p=144 nodes=2 wall_s=0.745271 MLUPS=2683.59
+nx=200 ny=100 steps=100000 p=216 nodes=3 wall_s=0.668414 MLUPS=2992.16
+nx=200 ny=100 steps=100000 p=288 nodes=4 wall_s=0.653774 MLUPS=3059.16
+nx=200 ny=100 steps=100000 p=432 nodes=6 wall_s=2.22361 MLUPS=899.44
+nx=200 ny=100 steps=100000 p=576 nodes=8 wall_s=1.81519 MLUPS=1101.81
+#
+nx=400 ny=200 steps=100000 p=108 nodes=2 wall_s=2.78439 MLUPS=2873.17
+nx=400 ny=200 steps=100000 p=144 nodes=2 wall_s=2.48356 MLUPS=3221.18
+nx=400 ny=200 steps=100000 p=216 nodes=3 wall_s=1.87224 MLUPS=4272.97
+nx=400 ny=200 steps=100000 p=288 nodes=4 wall_s=1.62962 MLUPS=4909.13
+nx=400 ny=200 steps=100000 p=432 nodes=6 wall_s=2.80393 MLUPS=2853.14
+nx=400 ny=200 steps=100000 p=576 nodes=8 wall_s=1.73762 MLUPS=4604
+#
+nx=800 ny=400 steps=50000 p=108 nodes=2 wall_s=5.03231 MLUPS=3179.45
+nx=800 ny=400 steps=50000 p=144 nodes=2 wall_s=3.71427 MLUPS=4307.71
+nx=800 ny=400 steps=50000 p=216 nodes=3 wall_s=2.62418 MLUPS=6097.15
+nx=800 ny=400 steps=50000 p=288 nodes=4 wall_s=2.08624 MLUPS=7669.31
+nx=800 ny=400 steps=50000 p=432 nodes=6 wall_s=1.57926 MLUPS=10131.3
+nx=800 ny=400 steps=50000 p=576 nodes=8 wall_s=1.36136 MLUPS=11752.9
+#
+nx=1000 ny=500 steps=10000 p=108 nodes=2 wall_s=1.46096 MLUPS=3422.41
+nx=1000 ny=500 steps=10000 p=144 nodes=2 wall_s=1.16892 MLUPS=4277.46
+nx=1000 ny=500 steps=10000 p=216 nodes=3 wall_s=0.895991 MLUPS=5580.41
+nx=1000 ny=500 steps=10000 p=288 nodes=4 wall_s=0.617118 MLUPS=8102.18
+nx=1000 ny=500 steps=10000 p=432 nodes=6 wall_s=0.461634 MLUPS=10831.1
+nx=1000 ny=500 steps=10000 p=576 nodes=8 wall_s=0.453096 MLUPS=11035.2
+#
+nx=2000 ny=1000 steps=10000 p=108 nodes=2 wall_s=7.70432 MLUPS=2595.95
+nx=2000 ny=1000 steps=10000 p=144 nodes=2 wall_s=4.87998 MLUPS=4098.37
+nx=2000 ny=1000 steps=10000 p=216 nodes=3 wall_s=3.05748 MLUPS=6541.33
+nx=2000 ny=1000 steps=10000 p=288 nodes=4 wall_s=2.59604 MLUPS=7704.03
+nx=2000 ny=1000 steps=10000 p=432 nodes=6 wall_s=1.70687 MLUPS=11717.4
+nx=2000 ny=1000 steps=10000 p=576 nodes=8 wall_s=1.5058 MLUPS=13282
+#
+nx=4000 ny=2000 steps=5000 p=108 nodes=2 wall_s=27.9907 MLUPS=1429.05
+nx=4000 ny=2000 steps=5000 p=144 nodes=2 wall_s=20.2413 MLUPS=1976.15
+nx=4000 ny=2000 steps=5000 p=216 nodes=3 wall_s=13.0855 MLUPS=3056.83
+nx=4000 ny=2000 steps=5000 p=288 nodes=4 wall_s=8.73688 MLUPS=4578.29
+nx=4000 ny=2000 steps=5000 p=432 nodes=6 wall_s=4.33354 MLUPS=9230.32
+nx=4000 ny=2000 steps=5000 p=576 nodes=8 wall_s=2.59546 MLUPS=15411.5
+#
+nx=8000 ny=4000 steps=2000 p=108 nodes=2 wall_s=42.6851 MLUPS=1499.35
+nx=8000 ny=4000 steps=2000 p=144 nodes=2 wall_s=32.6095 MLUPS=1962.62
+nx=8000 ny=4000 steps=2000 p=216 nodes=3 wall_s=21.9417 MLUPS=2916.82
+nx=8000 ny=4000 steps=2000 p=288 nodes=4 wall_s=16.4204 MLUPS=3897.6
+nx=8000 ny=4000 steps=2000 p=432 nodes=6 wall_s=11.8038 MLUPS=5422
+nx=8000 ny=4000 steps=2000 p=576 nodes=8 wall_s=8.57576 MLUPS=7462.9
+#
+nx=16000 ny=8000 steps=400 p=108 nodes=2 wall_s=33.8614 MLUPS=1512.05
+nx=16000 ny=8000 steps=400 p=144 nodes=2 wall_s=25.2813 MLUPS=2025.22
+nx=16000 ny=8000 steps=400 p=216 nodes=3 wall_s=17.4345 MLUPS=2936.71
+nx=16000 ny=8000 steps=400 p=288 nodes=4 wall_s=13.0744 MLUPS=3916.06
+nx=16000 ny=8000 steps=400 p=432 nodes=6 wall_s=8.57421 MLUPS=5971.39
+nx=16000 ny=8000 steps=400 p=576 nodes=8 wall_s=6.48286 MLUPS=7897.75
+#
+nx=200 ny=100 steps=100000 p=108 nodes=2 wall_s=0.820285 MLUPS=2438.18
+nx=200 ny=100 steps=100000 p=144 nodes=2 wall_s=0.716258 MLUPS=2792.29
+nx=200 ny=100 steps=100000 p=216 nodes=3 wall_s=0.660213 MLUPS=3029.32
+nx=200 ny=100 steps=100000 p=288 nodes=4 wall_s=0.670577 MLUPS=2982.51
+nx=200 ny=100 steps=100000 p=432 nodes=6 wall_s=2.45839 MLUPS=813.541
+nx=200 ny=100 steps=100000 p=576 nodes=8 wall_s=1.90964 MLUPS=1047.32
+#
+nx=400 ny=200 steps=100000 p=108 nodes=2 wall_s=2.79242 MLUPS=2864.9
+nx=400 ny=200 steps=100000 p=144 nodes=2 wall_s=2.39874 MLUPS=3335.09
+nx=400 ny=200 steps=100000 p=216 nodes=3 wall_s=1.8741 MLUPS=4268.71
+nx=400 ny=200 steps=100000 p=288 nodes=4 wall_s=1.68275 MLUPS=4754.13
+nx=400 ny=200 steps=100000 p=432 nodes=6 wall_s=2.47959 MLUPS=3226.33
+nx=400 ny=200 steps=100000 p=576 nodes=8 wall_s=1.5206 MLUPS=5261.09
+#
+nx=800 ny=400 steps=50000 p=108 nodes=2 wall_s=4.9064 MLUPS=3261.05
+nx=800 ny=400 steps=50000 p=144 nodes=2 wall_s=3.82651 MLUPS=4181.36
+nx=800 ny=400 steps=50000 p=216 nodes=3 wall_s=2.62471 MLUPS=6095.91
+nx=800 ny=400 steps=50000 p=288 nodes=4 wall_s=2.13579 MLUPS=7491.37
+nx=800 ny=400 steps=50000 p=432 nodes=6 wall_s=1.598 MLUPS=10012.5
+nx=800 ny=400 steps=50000 p=576 nodes=8 wall_s=1.37338 MLUPS=11650.1
+#
+nx=1000 ny=500 steps=10000 p=108 nodes=2 wall_s=1.4621 MLUPS=3419.74
+nx=1000 ny=500 steps=10000 p=144 nodes=2 wall_s=1.18217 MLUPS=4229.52
+nx=1000 ny=500 steps=10000 p=216 nodes=3 wall_s=0.859023 MLUPS=5820.56
+nx=1000 ny=500 steps=10000 p=288 nodes=4 wall_s=0.664566 MLUPS=7523.71
+nx=1000 ny=500 steps=10000 p=432 nodes=6 wall_s=0.449617 MLUPS=11120.6
+nx=1000 ny=500 steps=10000 p=576 nodes=8 wall_s=0.40494 MLUPS=12347.5
+#
+nx=2000 ny=1000 steps=10000 p=108 nodes=2 wall_s=7.70681 MLUPS=2595.11
+nx=2000 ny=1000 steps=10000 p=144 nodes=2 wall_s=5.26916 MLUPS=3795.67
+nx=2000 ny=1000 steps=10000 p=216 nodes=3 wall_s=3.01595 MLUPS=6631.4
+nx=2000 ny=1000 steps=10000 p=288 nodes=4 wall_s=2.20366 MLUPS=9075.83
+nx=2000 ny=1000 steps=10000 p=432 nodes=6 wall_s=1.55857 MLUPS=12832.3
+nx=2000 ny=1000 steps=10000 p=576 nodes=8 wall_s=1.19638 MLUPS=16717
+#
+nx=4000 ny=2000 steps=5000 p=108 nodes=2 wall_s=27.9391 MLUPS=1431.69
+nx=4000 ny=2000 steps=5000 p=144 nodes=2 wall_s=20.4553 MLUPS=1955.49
+nx=4000 ny=2000 steps=5000 p=216 nodes=3 wall_s=13.2907 MLUPS=3009.63
+nx=4000 ny=2000 steps=5000 p=288 nodes=4 wall_s=8.98811 MLUPS=4450.32
+nx=4000 ny=2000 steps=5000 p=432 nodes=6 wall_s=3.8453 MLUPS=10402.3
+nx=4000 ny=2000 steps=5000 p=576 nodes=8 wall_s=2.48584 MLUPS=16091.2
+#
+nx=8000 ny=4000 steps=2000 p=108 nodes=2 wall_s=42.7128 MLUPS=1498.38
+nx=8000 ny=4000 steps=2000 p=144 nodes=2 wall_s=32.3536 MLUPS=1978.14
+nx=8000 ny=4000 steps=2000 p=216 nodes=3 wall_s=21.6899 MLUPS=2950.69
+nx=8000 ny=4000 steps=2000 p=288 nodes=4 wall_s=17.035 MLUPS=3756.97
+nx=8000 ny=4000 steps=2000 p=432 nodes=6 wall_s=10.9216 MLUPS=5859.95
+nx=8000 ny=4000 steps=2000 p=576 nodes=8 wall_s=8.24296 MLUPS=7764.2
+#
+nx=16000 ny=8000 steps=400 p=108 nodes=2 wall_s=33.7023 MLUPS=1519.18
+nx=16000 ny=8000 steps=400 p=144 nodes=2 wall_s=25.3317 MLUPS=2021.19
+nx=16000 ny=8000 steps=400 p=216 nodes=3 wall_s=17.4292 MLUPS=2937.6
+nx=16000 ny=8000 steps=400 p=288 nodes=4 wall_s=13.07 MLUPS=3917.38
+nx=16000 ny=8000 steps=400 p=432 nodes=6 wall_s=8.61939 MLUPS=5940.1
+nx=16000 ny=8000 steps=400 p=576 nodes=8 wall_s=6.68642 MLUPS=7657.31
+#
+# done -- ven 29 mai 2026 13:42:56 CEST
