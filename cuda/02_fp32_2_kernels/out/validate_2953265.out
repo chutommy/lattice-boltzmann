@@ -1,0 +1,19 @@
+LBM 2D D2Q9 BGK  [CUDA, FP32]
+  grid          : 800 x 400
+  Re            : 100
+  u_in          : 0.05
+  tau           : 0.53
+  block         : 64 x 4
+  cylinder      : (200, 200), r = 10
+  steps         : 60000
+  output every  : 0 (0 = off)
+  output prefix : out/lbm
+  probe at      : (280, 200)
+  probe csv     : out/probe_cuda.csv
+Wall time : 4.32221 s
+MLUPS     : 4442.17
+
+samples used : 30000  (skipped first 30000)
+peak freq    : 4.000000e-04  cycles per lattice step
+period       : 2500.00  steps
+St           : 0.1600    (literature ~ 0.16 at Re 100)
