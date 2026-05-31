@@ -1,0 +1,14 @@
+lattice-boltzmann
+
+2D D2Q9 BGK lattice Boltzmann solver for flow past a cylinder.
+
+  serial/   reference and optimized single-core versions
+  mpi/      MPI domain decomposition
+  cuda/     GPU versions (FP64/FP32, two-kernel/fused)
+  viz/      plotting and analysis scripts
+  figures/  generated plots
+
+Build:  make  (in any variant directory; needs HDF5)
+Run:    build/lbm nx=800 ny=400 steps=60000
+Jobs:   sbatch run_*.sh
+Plots:  viz/plot_all.sh
